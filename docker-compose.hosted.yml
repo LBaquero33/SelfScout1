@@ -1,0 +1,39 @@
+services:
+  db:
+    image: postgres:16
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: selfscout
+      POSTGRES_USER: selfscout
+      POSTGRES_PASSWORD: selfscout_local_dev
+    volumes:
+      - selfscout_pg_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U selfscout -d selfscout"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile.web
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "3838:3838"
+    environment:
+      PORT: "3838"
+      HOST: "0.0.0.0"
+      SELFSCOUT_DB_BACKEND: "postgres"
+      SELFSCOUT_DB_URL: "postgresql://selfscout:selfscout_local_dev@db:5432/selfscout?sslmode=disable"
+      SELFSCOUT_PASSWORD_SALT: "${SELFSCOUT_PASSWORD_SALT}"
+      SELFSCOUT_RECOVERY_SALT: "${SELFSCOUT_RECOVERY_SALT}"
+      SELFSCOUT_SESSION_TOKEN_SALT: "${SELFSCOUT_SESSION_TOKEN_SALT}"
+      SELFSCOUT_DISABLE_LOCAL_SECRETS: "1"
+      SELFSCOUT_ALLOW_EPHEMERAL: "0"
+
+volumes:
+  selfscout_pg_data:

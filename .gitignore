@@ -1,0 +1,26 @@
+.Rhistory
+.RData
+.Rproj.user
+.DS_Store
+/data/selfscout.sqlite
+/data/media
+.env
+.Renviron
+selfscout-secrets.R
+selfscout-secrets.local.R
+
+# Generated runtime outputs / caches
+logs/
+tmp_report_table.html
+tmp_report_table_files/
+www/uploads/
+scripts/__pycache__/
+data/*.sqlite*
+data/*.bak
+data/*.bak.*
+
+# Large, regenerated statcast caches
+data/pybaseball_statcast_pitch_events.csv
+data/college_statcast_pitch_events.csv
+data/pybaseball_statcast_bbe_events.csv
+data/college_statcast_bbe_events.csv

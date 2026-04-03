@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="Baseball field background">
+  <rect width="1200" height="760" fill="#b9da3a"/>
+
+  <path d="M60 420 Q600 70 1140 420 L1200 505 L0 505 Z" fill="#86b438"/>
+  <path d="M0 505 L490 760 L710 760 L1200 505 L1200 760 L0 760 Z" fill="#74762a"/>
+
+  <path d="M245 430 Q600 195 955 430 L835 505 Q600 360 365 505 Z" fill="#a29227" stroke="#edf4ee" stroke-width="3"/>
+
+  <path d="M340 510 L600 350 L860 510 L600 680 Z" fill="#a88f1f"/>
+  <path d="M365 510 L600 370 L835 510 L600 655 Z" fill="#84b139"/>
+
+  <path d="M600 350 L340 510 L600 680 L860 510 Z" fill="none" stroke="#edf4ee" stroke-width="7"/>
+  <path d="M600 350 L600 680 L860 510" fill="none" stroke="#edf4ee" stroke-width="6"/>
+  <path d="M600 350 L340 510 L600 680" fill="none" stroke="#edf4ee" stroke-width="6"/>
+
+  <path d="M0 420 L358 640" stroke="#edf4ee" stroke-width="6" fill="none"/>
+  <path d="M1200 420 L842 640" stroke="#edf4ee" stroke-width="6" fill="none"/>
+
+  <rect x="588" y="338" width="24" height="24" fill="#edf4ee" transform="rotate(45 600 350)"/>
+  <rect x="328" y="498" width="24" height="24" fill="#edf4ee" transform="rotate(45 340 510)"/>
+  <rect x="848" y="498" width="24" height="24" fill="#edf4ee" transform="rotate(45 860 510)"/>
+
+  <ellipse cx="600" cy="610" rx="88" ry="64" fill="#a39227"/>
+  <path d="M520 610 A88 64 0 0 0 680 610" fill="none" stroke="#edf4ee" stroke-width="6"/>
+  <rect x="550" y="603" width="100" height="28" fill="#b9da3a" stroke="#edf4ee" stroke-width="3"/>
+  <path d="M594 612 L606 612 L605 624 L595 624 Z" fill="#edf4ee"/>
+
+  <ellipse cx="600" cy="430" rx="52" ry="32" fill="#b9da3a" stroke="#edf4ee" stroke-width="3"/>
+  <rect x="575" y="424" width="50" height="10" fill="#edf4ee"/>
+
+  <path d="M292 560 L322 531 L358 560 L322 590 Z" fill="none" stroke="#edf4ee" stroke-width="4"/>
+  <path d="M908 560 L878 531 L842 560 L878 590 Z" fill="none" stroke="#edf4ee" stroke-width="4"/>
+
+  <ellipse cx="435" cy="660" rx="30" ry="18" fill="none" stroke="#edf4ee" stroke-width="3"/>
+  <ellipse cx="765" cy="660" rx="30" ry="18" fill="none" stroke="#edf4ee" stroke-width="3"/>
+</svg>

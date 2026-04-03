@@ -1,0 +1,17 @@
+.DS_Store
+.dockerignore
+.env.hosted
+.env.hosted.example
+.git
+.gitignore
+Dockerfile.web
+docker-compose.hosted.yml
+logs
+render.yaml
+rsconnect
+tmp_report_table.html
+tmp_report_table_files
+data/*.sqlite
+data/*.sqlite-shm
+data/*.sqlite-wal
+data/*.sqlite.bak*

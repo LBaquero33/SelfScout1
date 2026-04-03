@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: selfscout-baseball
+    env: docker
+    dockerfilePath: ./Dockerfile.web
+    plan: starter
+    autoDeploy: true
+    healthCheckPath: /
+    envVars:
+      - key: SELFSCOUT_DB_BACKEND
+        value: postgres
+      - key: SELFSCOUT_ALLOW_EPHEMERAL
+        value: "0"
+      - key: SELFSCOUT_DISABLE_LOCAL_SECRETS
+        value: "1"
+      - key: SELFSCOUT_PASSWORD_SALT
+        sync: false
+      - key: SELFSCOUT_RECOVERY_SALT
+        sync: false
+      - key: SELFSCOUT_SESSION_TOKEN_SALT
+        sync: false
+      - key: SELFSCOUT_DB_URL
+        sync: false

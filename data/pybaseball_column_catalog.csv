@@ -1,0 +1,1880 @@
+dataset,column_index,column_name
+batting_stats,1,IDfg
+batting_stats,2,Season
+batting_stats,3,Name
+batting_stats,4,Team
+batting_stats,5,Age
+batting_stats,6,G
+batting_stats,7,AB
+batting_stats,8,PA
+batting_stats,9,H
+batting_stats,10,1B
+batting_stats,11,2B
+batting_stats,12,3B
+batting_stats,13,HR
+batting_stats,14,R
+batting_stats,15,RBI
+batting_stats,16,BB
+batting_stats,17,IBB
+batting_stats,18,SO
+batting_stats,19,HBP
+batting_stats,20,SF
+batting_stats,21,SH
+batting_stats,22,GDP
+batting_stats,23,SB
+batting_stats,24,CS
+batting_stats,25,AVG
+batting_stats,26,GB
+batting_stats,27,FB
+batting_stats,28,LD
+batting_stats,29,IFFB
+batting_stats,30,Pitches
+batting_stats,31,Balls
+batting_stats,32,Strikes
+batting_stats,33,IFH
+batting_stats,34,BU
+batting_stats,35,BUH
+batting_stats,36,BB%
+batting_stats,37,K%
+batting_stats,38,BB/K
+batting_stats,39,OBP
+batting_stats,40,SLG
+batting_stats,41,OPS
+batting_stats,42,ISO
+batting_stats,43,BABIP
+batting_stats,44,GB/FB
+batting_stats,45,LD%
+batting_stats,46,GB%
+batting_stats,47,FB%
+batting_stats,48,IFFB%
+batting_stats,49,HR/FB
+batting_stats,50,IFH%
+batting_stats,51,BUH%
+batting_stats,52,wOBA
+batting_stats,53,wRAA
+batting_stats,54,wRC
+batting_stats,55,Bat
+batting_stats,56,Fld
+batting_stats,57,Rep
+batting_stats,58,Pos
+batting_stats,59,RAR
+batting_stats,60,WAR
+batting_stats,61,Dol
+batting_stats,62,Spd
+batting_stats,63,wRC+
+batting_stats,64,WPA
+batting_stats,65,-WPA
+batting_stats,66,+WPA
+batting_stats,67,RE24
+batting_stats,68,REW
+batting_stats,69,pLI
+batting_stats,70,phLI
+batting_stats,71,PH
+batting_stats,72,WPA/LI
+batting_stats,73,Clutch
+batting_stats,74,FB% (Pitch)
+batting_stats,75,FBv
+batting_stats,76,SL%
+batting_stats,77,SLv
+batting_stats,78,CT%
+batting_stats,79,CTv
+batting_stats,80,CB%
+batting_stats,81,CBv
+batting_stats,82,CH%
+batting_stats,83,CHv
+batting_stats,84,SF%
+batting_stats,85,SFv
+batting_stats,86,KN%
+batting_stats,87,KNv
+batting_stats,88,XX%
+batting_stats,89,PO%
+batting_stats,90,wFB
+batting_stats,91,wSL
+batting_stats,92,wCT
+batting_stats,93,wCB
+batting_stats,94,wCH
+batting_stats,95,wSF
+batting_stats,96,wKN
+batting_stats,97,wFB/C
+batting_stats,98,wSL/C
+batting_stats,99,wCT/C
+batting_stats,100,wCB/C
+batting_stats,101,wCH/C
+batting_stats,102,wSF/C
+batting_stats,103,wKN/C
+batting_stats,104,O-Swing%
+batting_stats,105,Z-Swing%
+batting_stats,106,Swing%
+batting_stats,107,O-Contact%
+batting_stats,108,Z-Contact%
+batting_stats,109,Contact%
+batting_stats,110,Zone%
+batting_stats,111,F-Strike%
+batting_stats,112,SwStr%
+batting_stats,113,BsR
+batting_stats,114,FA% (sc)
+batting_stats,115,FT% (sc)
+batting_stats,116,FC% (sc)
+batting_stats,117,FS% (sc)
+batting_stats,118,FO% (sc)
+batting_stats,119,SI% (sc)
+batting_stats,120,SL% (sc)
+batting_stats,121,CU% (sc)
+batting_stats,122,KC% (sc)
+batting_stats,123,EP% (sc)
+batting_stats,124,CH% (sc)
+batting_stats,125,SC% (sc)
+batting_stats,126,KN% (sc)
+batting_stats,127,UN% (sc)
+batting_stats,128,vFA (sc)
+batting_stats,129,vFT (sc)
+batting_stats,130,vFC (sc)
+batting_stats,131,vFS (sc)
+batting_stats,132,vFO (sc)
+batting_stats,133,vSI (sc)
+batting_stats,134,vSL (sc)
+batting_stats,135,vCU (sc)
+batting_stats,136,vKC (sc)
+batting_stats,137,vEP (sc)
+batting_stats,138,vCH (sc)
+batting_stats,139,vSC (sc)
+batting_stats,140,vKN (sc)
+batting_stats,141,FA-X (sc)
+batting_stats,142,FT-X (sc)
+batting_stats,143,FC-X (sc)
+batting_stats,144,FS-X (sc)
+batting_stats,145,FO-X (sc)
+batting_stats,146,SI-X (sc)
+batting_stats,147,SL-X (sc)
+batting_stats,148,CU-X (sc)
+batting_stats,149,KC-X (sc)
+batting_stats,150,EP-X (sc)
+batting_stats,151,CH-X (sc)
+batting_stats,152,SC-X (sc)
+batting_stats,153,KN-X (sc)
+batting_stats,154,FA-Z (sc)
+batting_stats,155,FT-Z (sc)
+batting_stats,156,FC-Z (sc)
+batting_stats,157,FS-Z (sc)
+batting_stats,158,FO-Z (sc)
+batting_stats,159,SI-Z (sc)
+batting_stats,160,SL-Z (sc)
+batting_stats,161,CU-Z (sc)
+batting_stats,162,KC-Z (sc)
+batting_stats,163,EP-Z (sc)
+batting_stats,164,CH-Z (sc)
+batting_stats,165,SC-Z (sc)
+batting_stats,166,KN-Z (sc)
+batting_stats,167,wFA (sc)
+batting_stats,168,wFT (sc)
+batting_stats,169,wFC (sc)
+batting_stats,170,wFS (sc)
+batting_stats,171,wFO (sc)
+batting_stats,172,wSI (sc)
+batting_stats,173,wSL (sc)
+batting_stats,174,wCU (sc)
+batting_stats,175,wKC (sc)
+batting_stats,176,wEP (sc)
+batting_stats,177,wCH (sc)
+batting_stats,178,wSC (sc)
+batting_stats,179,wKN (sc)
+batting_stats,180,wFA/C (sc)
+batting_stats,181,wFT/C (sc)
+batting_stats,182,wFC/C (sc)
+batting_stats,183,wFS/C (sc)
+batting_stats,184,wFO/C (sc)
+batting_stats,185,wSI/C (sc)
+batting_stats,186,wSL/C (sc)
+batting_stats,187,wCU/C (sc)
+batting_stats,188,wKC/C (sc)
+batting_stats,189,wEP/C (sc)
+batting_stats,190,wCH/C (sc)
+batting_stats,191,wSC/C (sc)
+batting_stats,192,wKN/C (sc)
+batting_stats,193,O-Swing% (sc)
+batting_stats,194,Z-Swing% (sc)
+batting_stats,195,Swing% (sc)
+batting_stats,196,O-Contact% (sc)
+batting_stats,197,Z-Contact% (sc)
+batting_stats,198,Contact% (sc)
+batting_stats,199,Zone% (sc)
+batting_stats,200,Pace
+batting_stats,201,Def
+batting_stats,202,wSB
+batting_stats,203,UBR
+batting_stats,204,Age Rng
+batting_stats,205,Off
+batting_stats,206,Lg
+batting_stats,207,wGDP
+batting_stats,208,Pull%
+batting_stats,209,Cent%
+batting_stats,210,Oppo%
+batting_stats,211,Soft%
+batting_stats,212,Med%
+batting_stats,213,Hard%
+batting_stats,214,TTO%
+batting_stats,215,CH% (pi)
+batting_stats,216,CS% (pi)
+batting_stats,217,CU% (pi)
+batting_stats,218,FA% (pi)
+batting_stats,219,FC% (pi)
+batting_stats,220,FS% (pi)
+batting_stats,221,KN% (pi)
+batting_stats,222,SB% (pi)
+batting_stats,223,SI% (pi)
+batting_stats,224,SL% (pi)
+batting_stats,225,XX% (pi)
+batting_stats,226,vCH (pi)
+batting_stats,227,vCS (pi)
+batting_stats,228,vCU (pi)
+batting_stats,229,vFA (pi)
+batting_stats,230,vFC (pi)
+batting_stats,231,vFS (pi)
+batting_stats,232,vKN (pi)
+batting_stats,233,vSB (pi)
+batting_stats,234,vSI (pi)
+batting_stats,235,vSL (pi)
+batting_stats,236,vXX (pi)
+batting_stats,237,CH-X (pi)
+batting_stats,238,CS-X (pi)
+batting_stats,239,CU-X (pi)
+batting_stats,240,FA-X (pi)
+batting_stats,241,FC-X (pi)
+batting_stats,242,FS-X (pi)
+batting_stats,243,KN-X (pi)
+batting_stats,244,SB-X (pi)
+batting_stats,245,SI-X (pi)
+batting_stats,246,SL-X (pi)
+batting_stats,247,XX-X (pi)
+batting_stats,248,CH-Z (pi)
+batting_stats,249,CS-Z (pi)
+batting_stats,250,CU-Z (pi)
+batting_stats,251,FA-Z (pi)
+batting_stats,252,FC-Z (pi)
+batting_stats,253,FS-Z (pi)
+batting_stats,254,KN-Z (pi)
+batting_stats,255,SB-Z (pi)
+batting_stats,256,SI-Z (pi)
+batting_stats,257,SL-Z (pi)
+batting_stats,258,XX-Z (pi)
+batting_stats,259,wCH (pi)
+batting_stats,260,wCS (pi)
+batting_stats,261,wCU (pi)
+batting_stats,262,wFA (pi)
+batting_stats,263,wFC (pi)
+batting_stats,264,wFS (pi)
+batting_stats,265,wKN (pi)
+batting_stats,266,wSB (pi)
+batting_stats,267,wSI (pi)
+batting_stats,268,wSL (pi)
+batting_stats,269,wXX (pi)
+batting_stats,270,wCH/C (pi)
+batting_stats,271,wCS/C (pi)
+batting_stats,272,wCU/C (pi)
+batting_stats,273,wFA/C (pi)
+batting_stats,274,wFC/C (pi)
+batting_stats,275,wFS/C (pi)
+batting_stats,276,wKN/C (pi)
+batting_stats,277,wSB/C (pi)
+batting_stats,278,wSI/C (pi)
+batting_stats,279,wSL/C (pi)
+batting_stats,280,wXX/C (pi)
+batting_stats,281,O-Swing% (pi)
+batting_stats,282,Z-Swing% (pi)
+batting_stats,283,Swing% (pi)
+batting_stats,284,O-Contact% (pi)
+batting_stats,285,Z-Contact% (pi)
+batting_stats,286,Contact% (pi)
+batting_stats,287,Zone% (pi)
+batting_stats,288,Pace (pi)
+batting_stats,289,FRM
+batting_stats,290,AVG+
+batting_stats,291,BB%+
+batting_stats,292,K%+
+batting_stats,293,OBP+
+batting_stats,294,SLG+
+batting_stats,295,ISO+
+batting_stats,296,BABIP+
+batting_stats,297,LD+%
+batting_stats,298,GB%+
+batting_stats,299,FB%+
+batting_stats,300,HR/FB%+
+batting_stats,301,Pull%+
+batting_stats,302,Cent%+
+batting_stats,303,Oppo%+
+batting_stats,304,Soft%+
+batting_stats,305,Med%+
+batting_stats,306,Hard%+
+batting_stats,307,EV
+batting_stats,308,LA
+batting_stats,309,Barrels
+batting_stats,310,Barrel%
+batting_stats,311,maxEV
+batting_stats,312,HardHit
+batting_stats,313,HardHit%
+batting_stats,314,Events
+batting_stats,315,CStr%
+batting_stats,316,CSW%
+batting_stats,317,xBA
+batting_stats,318,xSLG
+batting_stats,319,xwOBA
+batting_stats,320,L-WAR
+chadwick_register,1,name_last
+chadwick_register,2,name_first
+chadwick_register,3,key_mlbam
+chadwick_register,4,key_retro
+chadwick_register,5,key_bbref
+chadwick_register,6,key_fangraphs
+chadwick_register,7,mlb_played_first
+chadwick_register,8,mlb_played_last
+pitching_stats,1,IDfg
+pitching_stats,2,Season
+pitching_stats,3,Name
+pitching_stats,4,Team
+pitching_stats,5,Age
+pitching_stats,6,W
+pitching_stats,7,L
+pitching_stats,8,WAR
+pitching_stats,9,ERA
+pitching_stats,10,G
+pitching_stats,11,GS
+pitching_stats,12,CG
+pitching_stats,13,ShO
+pitching_stats,14,SV
+pitching_stats,15,BS
+pitching_stats,16,IP
+pitching_stats,17,TBF
+pitching_stats,18,H
+pitching_stats,19,R
+pitching_stats,20,ER
+pitching_stats,21,HR
+pitching_stats,22,BB
+pitching_stats,23,IBB
+pitching_stats,24,HBP
+pitching_stats,25,WP
+pitching_stats,26,BK
+pitching_stats,27,SO
+pitching_stats,28,GB
+pitching_stats,29,FB
+pitching_stats,30,LD
+pitching_stats,31,IFFB
+pitching_stats,32,Balls
+pitching_stats,33,Strikes
+pitching_stats,34,Pitches
+pitching_stats,35,RS
+pitching_stats,36,IFH
+pitching_stats,37,BU
+pitching_stats,38,BUH
+pitching_stats,39,K/9
+pitching_stats,40,BB/9
+pitching_stats,41,K/BB
+pitching_stats,42,H/9
+pitching_stats,43,HR/9
+pitching_stats,44,AVG
+pitching_stats,45,WHIP
+pitching_stats,46,BABIP
+pitching_stats,47,LOB%
+pitching_stats,48,FIP
+pitching_stats,49,GB/FB
+pitching_stats,50,LD%
+pitching_stats,51,GB%
+pitching_stats,52,FB%
+pitching_stats,53,IFFB%
+pitching_stats,54,HR/FB
+pitching_stats,55,IFH%
+pitching_stats,56,BUH%
+pitching_stats,57,Starting
+pitching_stats,58,Start-IP
+pitching_stats,59,Relieving
+pitching_stats,60,Relief-IP
+pitching_stats,61,RAR
+pitching_stats,62,Dollars
+pitching_stats,63,tERA
+pitching_stats,64,xFIP
+pitching_stats,65,WPA
+pitching_stats,66,-WPA
+pitching_stats,67,+WPA
+pitching_stats,68,RE24
+pitching_stats,69,REW
+pitching_stats,70,pLI
+pitching_stats,71,inLI
+pitching_stats,72,gmLI
+pitching_stats,73,exLI
+pitching_stats,74,Pulls
+pitching_stats,75,WPA/LI
+pitching_stats,76,Clutch
+pitching_stats,77,FB% 2
+pitching_stats,78,FBv
+pitching_stats,79,SL%
+pitching_stats,80,SLv
+pitching_stats,81,CT%
+pitching_stats,82,CTv
+pitching_stats,83,CB%
+pitching_stats,84,CBv
+pitching_stats,85,CH%
+pitching_stats,86,CHv
+pitching_stats,87,SF%
+pitching_stats,88,SFv
+pitching_stats,89,KN%
+pitching_stats,90,KNv
+pitching_stats,91,XX%
+pitching_stats,92,PO%
+pitching_stats,93,wFB
+pitching_stats,94,wSL
+pitching_stats,95,wCT
+pitching_stats,96,wCB
+pitching_stats,97,wCH
+pitching_stats,98,wSF
+pitching_stats,99,wKN
+pitching_stats,100,wFB/C
+pitching_stats,101,wSL/C
+pitching_stats,102,wCT/C
+pitching_stats,103,wCB/C
+pitching_stats,104,wCH/C
+pitching_stats,105,wSF/C
+pitching_stats,106,wKN/C
+pitching_stats,107,O-Swing%
+pitching_stats,108,Z-Swing%
+pitching_stats,109,Swing%
+pitching_stats,110,O-Contact%
+pitching_stats,111,Z-Contact%
+pitching_stats,112,Contact%
+pitching_stats,113,Zone%
+pitching_stats,114,F-Strike%
+pitching_stats,115,SwStr%
+pitching_stats,116,HLD
+pitching_stats,117,SD
+pitching_stats,118,MD
+pitching_stats,119,ERA-
+pitching_stats,120,FIP-
+pitching_stats,121,xFIP-
+pitching_stats,122,K%
+pitching_stats,123,BB%
+pitching_stats,124,SIERA
+pitching_stats,125,RS/9
+pitching_stats,126,E-F
+pitching_stats,127,FA% (sc)
+pitching_stats,128,FT% (sc)
+pitching_stats,129,FC% (sc)
+pitching_stats,130,FS% (sc)
+pitching_stats,131,FO% (sc)
+pitching_stats,132,SI% (sc)
+pitching_stats,133,SL% (sc)
+pitching_stats,134,CU% (sc)
+pitching_stats,135,KC% (sc)
+pitching_stats,136,EP% (sc)
+pitching_stats,137,CH% (sc)
+pitching_stats,138,SC% (sc)
+pitching_stats,139,KN% (sc)
+pitching_stats,140,UN% (sc)
+pitching_stats,141,vFA (sc)
+pitching_stats,142,vFT (sc)
+pitching_stats,143,vFC (sc)
+pitching_stats,144,vFS (sc)
+pitching_stats,145,vFO (sc)
+pitching_stats,146,vSI (sc)
+pitching_stats,147,vSL (sc)
+pitching_stats,148,vCU (sc)
+pitching_stats,149,vKC (sc)
+pitching_stats,150,vEP (sc)
+pitching_stats,151,vCH (sc)
+pitching_stats,152,vSC (sc)
+pitching_stats,153,vKN (sc)
+pitching_stats,154,FA-X (sc)
+pitching_stats,155,FT-X (sc)
+pitching_stats,156,FC-X (sc)
+pitching_stats,157,FS-X (sc)
+pitching_stats,158,FO-X (sc)
+pitching_stats,159,SI-X (sc)
+pitching_stats,160,SL-X (sc)
+pitching_stats,161,CU-X (sc)
+pitching_stats,162,KC-X (sc)
+pitching_stats,163,EP-X (sc)
+pitching_stats,164,CH-X (sc)
+pitching_stats,165,SC-X (sc)
+pitching_stats,166,KN-X (sc)
+pitching_stats,167,FA-Z (sc)
+pitching_stats,168,FT-Z (sc)
+pitching_stats,169,FC-Z (sc)
+pitching_stats,170,FS-Z (sc)
+pitching_stats,171,FO-Z (sc)
+pitching_stats,172,SI-Z (sc)
+pitching_stats,173,SL-Z (sc)
+pitching_stats,174,CU-Z (sc)
+pitching_stats,175,KC-Z (sc)
+pitching_stats,176,EP-Z (sc)
+pitching_stats,177,CH-Z (sc)
+pitching_stats,178,SC-Z (sc)
+pitching_stats,179,KN-Z (sc)
+pitching_stats,180,wFA (sc)
+pitching_stats,181,wFT (sc)
+pitching_stats,182,wFC (sc)
+pitching_stats,183,wFS (sc)
+pitching_stats,184,wFO (sc)
+pitching_stats,185,wSI (sc)
+pitching_stats,186,wSL (sc)
+pitching_stats,187,wCU (sc)
+pitching_stats,188,wKC (sc)
+pitching_stats,189,wEP (sc)
+pitching_stats,190,wCH (sc)
+pitching_stats,191,wSC (sc)
+pitching_stats,192,wKN (sc)
+pitching_stats,193,wFA/C (sc)
+pitching_stats,194,wFT/C (sc)
+pitching_stats,195,wFC/C (sc)
+pitching_stats,196,wFS/C (sc)
+pitching_stats,197,wFO/C (sc)
+pitching_stats,198,wSI/C (sc)
+pitching_stats,199,wSL/C (sc)
+pitching_stats,200,wCU/C (sc)
+pitching_stats,201,wKC/C (sc)
+pitching_stats,202,wEP/C (sc)
+pitching_stats,203,wCH/C (sc)
+pitching_stats,204,wSC/C (sc)
+pitching_stats,205,wKN/C (sc)
+pitching_stats,206,O-Swing% (sc)
+pitching_stats,207,Z-Swing% (sc)
+pitching_stats,208,Swing% (sc)
+pitching_stats,209,O-Contact% (sc)
+pitching_stats,210,Z-Contact% (sc)
+pitching_stats,211,Contact% (sc)
+pitching_stats,212,Zone% (sc)
+pitching_stats,213,Pace
+pitching_stats,214,RA9-WAR
+pitching_stats,215,BIP-Wins
+pitching_stats,216,LOB-Wins
+pitching_stats,217,FDP-Wins
+pitching_stats,218,Age Rng
+pitching_stats,219,K-BB%
+pitching_stats,220,Pull%
+pitching_stats,221,Cent%
+pitching_stats,222,Oppo%
+pitching_stats,223,Soft%
+pitching_stats,224,Med%
+pitching_stats,225,Hard%
+pitching_stats,226,kwERA
+pitching_stats,227,TTO%
+pitching_stats,228,CH% (pi)
+pitching_stats,229,CS% (pi)
+pitching_stats,230,CU% (pi)
+pitching_stats,231,FA% (pi)
+pitching_stats,232,FC% (pi)
+pitching_stats,233,FS% (pi)
+pitching_stats,234,KN% (pi)
+pitching_stats,235,SB% (pi)
+pitching_stats,236,SI% (pi)
+pitching_stats,237,SL% (pi)
+pitching_stats,238,XX% (pi)
+pitching_stats,239,vCH (pi)
+pitching_stats,240,vCS (pi)
+pitching_stats,241,vCU (pi)
+pitching_stats,242,vFA (pi)
+pitching_stats,243,vFC (pi)
+pitching_stats,244,vFS (pi)
+pitching_stats,245,vKN (pi)
+pitching_stats,246,vSB (pi)
+pitching_stats,247,vSI (pi)
+pitching_stats,248,vSL (pi)
+pitching_stats,249,vXX (pi)
+pitching_stats,250,CH-X (pi)
+pitching_stats,251,CS-X (pi)
+pitching_stats,252,CU-X (pi)
+pitching_stats,253,FA-X (pi)
+pitching_stats,254,FC-X (pi)
+pitching_stats,255,FS-X (pi)
+pitching_stats,256,KN-X (pi)
+pitching_stats,257,SB-X (pi)
+pitching_stats,258,SI-X (pi)
+pitching_stats,259,SL-X (pi)
+pitching_stats,260,XX-X (pi)
+pitching_stats,261,CH-Z (pi)
+pitching_stats,262,CS-Z (pi)
+pitching_stats,263,CU-Z (pi)
+pitching_stats,264,FA-Z (pi)
+pitching_stats,265,FC-Z (pi)
+pitching_stats,266,FS-Z (pi)
+pitching_stats,267,KN-Z (pi)
+pitching_stats,268,SB-Z (pi)
+pitching_stats,269,SI-Z (pi)
+pitching_stats,270,SL-Z (pi)
+pitching_stats,271,XX-Z (pi)
+pitching_stats,272,wCH (pi)
+pitching_stats,273,wCS (pi)
+pitching_stats,274,wCU (pi)
+pitching_stats,275,wFA (pi)
+pitching_stats,276,wFC (pi)
+pitching_stats,277,wFS (pi)
+pitching_stats,278,wKN (pi)
+pitching_stats,279,wSB (pi)
+pitching_stats,280,wSI (pi)
+pitching_stats,281,wSL (pi)
+pitching_stats,282,wXX (pi)
+pitching_stats,283,wCH/C (pi)
+pitching_stats,284,wCS/C (pi)
+pitching_stats,285,wCU/C (pi)
+pitching_stats,286,wFA/C (pi)
+pitching_stats,287,wFC/C (pi)
+pitching_stats,288,wFS/C (pi)
+pitching_stats,289,wKN/C (pi)
+pitching_stats,290,wSB/C (pi)
+pitching_stats,291,wSI/C (pi)
+pitching_stats,292,wSL/C (pi)
+pitching_stats,293,wXX/C (pi)
+pitching_stats,294,O-Swing% (pi)
+pitching_stats,295,Z-Swing% (pi)
+pitching_stats,296,Swing% (pi)
+pitching_stats,297,O-Contact% (pi)
+pitching_stats,298,Z-Contact% (pi)
+pitching_stats,299,Contact% (pi)
+pitching_stats,300,Zone% (pi)
+pitching_stats,301,Pace (pi)
+pitching_stats,302,FRM
+pitching_stats,303,K/9+
+pitching_stats,304,BB/9+
+pitching_stats,305,K/BB+
+pitching_stats,306,H/9+
+pitching_stats,307,HR/9+
+pitching_stats,308,AVG+
+pitching_stats,309,WHIP+
+pitching_stats,310,BABIP+
+pitching_stats,311,LOB%+
+pitching_stats,312,K%+
+pitching_stats,313,BB%+
+pitching_stats,314,LD%+
+pitching_stats,315,GB%+
+pitching_stats,316,FB%+
+pitching_stats,317,HR/FB%+
+pitching_stats,318,Pull%+
+pitching_stats,319,Cent%+
+pitching_stats,320,Oppo%+
+pitching_stats,321,Soft%+
+pitching_stats,322,Med%+
+pitching_stats,323,Hard%+
+pitching_stats,324,EV
+pitching_stats,325,LA
+pitching_stats,326,Barrels
+pitching_stats,327,Barrel%
+pitching_stats,328,maxEV
+pitching_stats,329,HardHit
+pitching_stats,330,HardHit%
+pitching_stats,331,Events
+pitching_stats,332,CStr%
+pitching_stats,333,CSW%
+pitching_stats,334,xERA
+pitching_stats,335,botERA
+pitching_stats,336,botOvr CH
+pitching_stats,337,botStf CH
+pitching_stats,338,botCmd CH
+pitching_stats,339,botOvr CU
+pitching_stats,340,botStf CU
+pitching_stats,341,botCmd CU
+pitching_stats,342,botOvr FA
+pitching_stats,343,botStf FA
+pitching_stats,344,botCmd FA
+pitching_stats,345,botOvr SI
+pitching_stats,346,botStf SI
+pitching_stats,347,botCmd SI
+pitching_stats,348,botOvr SL
+pitching_stats,349,botStf SL
+pitching_stats,350,botCmd SL
+pitching_stats,351,botOvr KC
+pitching_stats,352,botStf KC
+pitching_stats,353,botCmd KC
+pitching_stats,354,botOvr FC
+pitching_stats,355,botStf FC
+pitching_stats,356,botCmd FC
+pitching_stats,357,botOvr FS
+pitching_stats,358,botStf FS
+pitching_stats,359,botCmd FS
+pitching_stats,360,botOvr
+pitching_stats,361,botStf
+pitching_stats,362,botCmd
+pitching_stats,363,botxRV100
+pitching_stats,364,Stf+ CH
+pitching_stats,365,Loc+ CH
+pitching_stats,366,Pit+ CH
+pitching_stats,367,Stf+ CU
+pitching_stats,368,Loc+ CU
+pitching_stats,369,Pit+ CU
+pitching_stats,370,Stf+ FA
+pitching_stats,371,Loc+ FA
+pitching_stats,372,Pit+ FA
+pitching_stats,373,Stf+ SI
+pitching_stats,374,Loc+ SI
+pitching_stats,375,Pit+ SI
+pitching_stats,376,Stf+ SL
+pitching_stats,377,Loc+ SL
+pitching_stats,378,Pit+ SL
+pitching_stats,379,Stf+ KC
+pitching_stats,380,Loc+ KC
+pitching_stats,381,Pit+ KC
+pitching_stats,382,Stf+ FC
+pitching_stats,383,Loc+ FC
+pitching_stats,384,Pit+ FC
+pitching_stats,385,Stf+ FS
+pitching_stats,386,Loc+ FS
+pitching_stats,387,Pit+ FS
+pitching_stats,388,Stuff+
+pitching_stats,389,Location+
+pitching_stats,390,Pitching+
+pitching_stats,391,Stf+ FO
+pitching_stats,392,Loc+ FO
+pitching_stats,393,Pit+ FO
+playerid_lookup_aaron_judge,1,name_last
+playerid_lookup_aaron_judge,2,name_first
+playerid_lookup_aaron_judge,3,key_mlbam
+playerid_lookup_aaron_judge,4,key_retro
+playerid_lookup_aaron_judge,5,key_bbref
+playerid_lookup_aaron_judge,6,key_fangraphs
+playerid_lookup_aaron_judge,7,mlb_played_first
+playerid_lookup_aaron_judge,8,mlb_played_last
+schedule_and_record_NYY,1,Date
+schedule_and_record_NYY,2,Tm
+schedule_and_record_NYY,3,Home_Away
+schedule_and_record_NYY,4,Opp
+schedule_and_record_NYY,5,W/L
+schedule_and_record_NYY,6,R
+schedule_and_record_NYY,7,RA
+schedule_and_record_NYY,8,Inn
+schedule_and_record_NYY,9,W-L
+schedule_and_record_NYY,10,Rank
+schedule_and_record_NYY,11,GB
+schedule_and_record_NYY,12,Win
+schedule_and_record_NYY,13,Loss
+schedule_and_record_NYY,14,Save
+schedule_and_record_NYY,15,Time
+schedule_and_record_NYY,16,D/N
+schedule_and_record_NYY,17,Attendance
+schedule_and_record_NYY,18,cLI
+schedule_and_record_NYY,19,Streak
+schedule_and_record_NYY,20,Orig. Scheduled
+standings,1,Tm
+standings,2,W
+standings,3,L
+standings,4,W-L%
+standings,5,GB
+statcast,1,pitch_type
+statcast,2,game_date
+statcast,3,release_speed
+statcast,4,release_pos_x
+statcast,5,release_pos_z
+statcast,6,player_name
+statcast,7,batter
+statcast,8,pitcher
+statcast,9,events
+statcast,10,description
+statcast,11,spin_dir
+statcast,12,spin_rate_deprecated
+statcast,13,break_angle_deprecated
+statcast,14,break_length_deprecated
+statcast,15,zone
+statcast,16,des
+statcast,17,game_type
+statcast,18,stand
+statcast,19,p_throws
+statcast,20,home_team
+statcast,21,away_team
+statcast,22,type
+statcast,23,hit_location
+statcast,24,bb_type
+statcast,25,balls
+statcast,26,strikes
+statcast,27,game_year
+statcast,28,pfx_x
+statcast,29,pfx_z
+statcast,30,plate_x
+statcast,31,plate_z
+statcast,32,on_3b
+statcast,33,on_2b
+statcast,34,on_1b
+statcast,35,outs_when_up
+statcast,36,inning
+statcast,37,inning_topbot
+statcast,38,hc_x
+statcast,39,hc_y
+statcast,40,tfs_deprecated
+statcast,41,tfs_zulu_deprecated
+statcast,42,umpire
+statcast,43,sv_id
+statcast,44,vx0
+statcast,45,vy0
+statcast,46,vz0
+statcast,47,ax
+statcast,48,ay
+statcast,49,az
+statcast,50,sz_top
+statcast,51,sz_bot
+statcast,52,hit_distance_sc
+statcast,53,launch_speed
+statcast,54,launch_angle
+statcast,55,effective_speed
+statcast,56,release_spin_rate
+statcast,57,release_extension
+statcast,58,game_pk
+statcast,59,fielder_2
+statcast,60,fielder_3
+statcast,61,fielder_4
+statcast,62,fielder_5
+statcast,63,fielder_6
+statcast,64,fielder_7
+statcast,65,fielder_8
+statcast,66,fielder_9
+statcast,67,release_pos_y
+statcast,68,estimated_ba_using_speedangle
+statcast,69,estimated_woba_using_speedangle
+statcast,70,woba_value
+statcast,71,woba_denom
+statcast,72,babip_value
+statcast,73,iso_value
+statcast,74,launch_speed_angle
+statcast,75,at_bat_number
+statcast,76,pitch_number
+statcast,77,pitch_name
+statcast,78,home_score
+statcast,79,away_score
+statcast,80,bat_score
+statcast,81,fld_score
+statcast,82,post_away_score
+statcast,83,post_home_score
+statcast,84,post_bat_score
+statcast,85,post_fld_score
+statcast,86,if_fielding_alignment
+statcast,87,of_fielding_alignment
+statcast,88,spin_axis
+statcast,89,delta_home_win_exp
+statcast,90,delta_run_exp
+statcast,91,bat_speed
+statcast,92,swing_length
+statcast,93,estimated_slg_using_speedangle
+statcast,94,delta_pitcher_run_exp
+statcast,95,hyper_speed
+statcast,96,home_score_diff
+statcast,97,bat_score_diff
+statcast,98,home_win_exp
+statcast,99,bat_win_exp
+statcast,100,age_pit_legacy
+statcast,101,age_bat_legacy
+statcast,102,age_pit
+statcast,103,age_bat
+statcast,104,n_thruorder_pitcher
+statcast,105,n_priorpa_thisgame_player_at_bat
+statcast,106,pitcher_days_since_prev_game
+statcast,107,batter_days_since_prev_game
+statcast,108,pitcher_days_until_next_game
+statcast,109,batter_days_until_next_game
+statcast,110,api_break_z_with_gravity
+statcast,111,api_break_x_arm
+statcast,112,api_break_x_batter_in
+statcast,113,arm_angle
+statcast,114,attack_angle
+statcast,115,attack_direction
+statcast,116,swing_path_tilt
+statcast,117,intercept_ball_minus_batter_pos_x_inches
+statcast,118,intercept_ball_minus_batter_pos_y_inches
+statcast_batter_mike_trout,1,pitch_type
+statcast_batter_mike_trout,2,game_date
+statcast_batter_mike_trout,3,release_speed
+statcast_batter_mike_trout,4,release_pos_x
+statcast_batter_mike_trout,5,release_pos_z
+statcast_batter_mike_trout,6,player_name
+statcast_batter_mike_trout,7,batter
+statcast_batter_mike_trout,8,pitcher
+statcast_batter_mike_trout,9,events
+statcast_batter_mike_trout,10,description
+statcast_batter_mike_trout,11,spin_dir
+statcast_batter_mike_trout,12,spin_rate_deprecated
+statcast_batter_mike_trout,13,break_angle_deprecated
+statcast_batter_mike_trout,14,break_length_deprecated
+statcast_batter_mike_trout,15,zone
+statcast_batter_mike_trout,16,des
+statcast_batter_mike_trout,17,game_type
+statcast_batter_mike_trout,18,stand
+statcast_batter_mike_trout,19,p_throws
+statcast_batter_mike_trout,20,home_team
+statcast_batter_mike_trout,21,away_team
+statcast_batter_mike_trout,22,type
+statcast_batter_mike_trout,23,hit_location
+statcast_batter_mike_trout,24,bb_type
+statcast_batter_mike_trout,25,balls
+statcast_batter_mike_trout,26,strikes
+statcast_batter_mike_trout,27,game_year
+statcast_batter_mike_trout,28,pfx_x
+statcast_batter_mike_trout,29,pfx_z
+statcast_batter_mike_trout,30,plate_x
+statcast_batter_mike_trout,31,plate_z
+statcast_batter_mike_trout,32,on_3b
+statcast_batter_mike_trout,33,on_2b
+statcast_batter_mike_trout,34,on_1b
+statcast_batter_mike_trout,35,outs_when_up
+statcast_batter_mike_trout,36,inning
+statcast_batter_mike_trout,37,inning_topbot
+statcast_batter_mike_trout,38,hc_x
+statcast_batter_mike_trout,39,hc_y
+statcast_batter_mike_trout,40,tfs_deprecated
+statcast_batter_mike_trout,41,tfs_zulu_deprecated
+statcast_batter_mike_trout,42,umpire
+statcast_batter_mike_trout,43,sv_id
+statcast_batter_mike_trout,44,vx0
+statcast_batter_mike_trout,45,vy0
+statcast_batter_mike_trout,46,vz0
+statcast_batter_mike_trout,47,ax
+statcast_batter_mike_trout,48,ay
+statcast_batter_mike_trout,49,az
+statcast_batter_mike_trout,50,sz_top
+statcast_batter_mike_trout,51,sz_bot
+statcast_batter_mike_trout,52,hit_distance_sc
+statcast_batter_mike_trout,53,launch_speed
+statcast_batter_mike_trout,54,launch_angle
+statcast_batter_mike_trout,55,effective_speed
+statcast_batter_mike_trout,56,release_spin_rate
+statcast_batter_mike_trout,57,release_extension
+statcast_batter_mike_trout,58,game_pk
+statcast_batter_mike_trout,59,fielder_2
+statcast_batter_mike_trout,60,fielder_3
+statcast_batter_mike_trout,61,fielder_4
+statcast_batter_mike_trout,62,fielder_5
+statcast_batter_mike_trout,63,fielder_6
+statcast_batter_mike_trout,64,fielder_7
+statcast_batter_mike_trout,65,fielder_8
+statcast_batter_mike_trout,66,fielder_9
+statcast_batter_mike_trout,67,release_pos_y
+statcast_batter_mike_trout,68,estimated_ba_using_speedangle
+statcast_batter_mike_trout,69,estimated_woba_using_speedangle
+statcast_batter_mike_trout,70,woba_value
+statcast_batter_mike_trout,71,woba_denom
+statcast_batter_mike_trout,72,babip_value
+statcast_batter_mike_trout,73,iso_value
+statcast_batter_mike_trout,74,launch_speed_angle
+statcast_batter_mike_trout,75,at_bat_number
+statcast_batter_mike_trout,76,pitch_number
+statcast_batter_mike_trout,77,pitch_name
+statcast_batter_mike_trout,78,home_score
+statcast_batter_mike_trout,79,away_score
+statcast_batter_mike_trout,80,bat_score
+statcast_batter_mike_trout,81,fld_score
+statcast_batter_mike_trout,82,post_away_score
+statcast_batter_mike_trout,83,post_home_score
+statcast_batter_mike_trout,84,post_bat_score
+statcast_batter_mike_trout,85,post_fld_score
+statcast_batter_mike_trout,86,if_fielding_alignment
+statcast_batter_mike_trout,87,of_fielding_alignment
+statcast_batter_mike_trout,88,spin_axis
+statcast_batter_mike_trout,89,delta_home_win_exp
+statcast_batter_mike_trout,90,delta_run_exp
+statcast_batter_mike_trout,91,bat_speed
+statcast_batter_mike_trout,92,swing_length
+statcast_batter_mike_trout,93,estimated_slg_using_speedangle
+statcast_batter_mike_trout,94,delta_pitcher_run_exp
+statcast_batter_mike_trout,95,hyper_speed
+statcast_batter_mike_trout,96,home_score_diff
+statcast_batter_mike_trout,97,bat_score_diff
+statcast_batter_mike_trout,98,home_win_exp
+statcast_batter_mike_trout,99,bat_win_exp
+statcast_batter_mike_trout,100,age_pit_legacy
+statcast_batter_mike_trout,101,age_bat_legacy
+statcast_batter_mike_trout,102,age_pit
+statcast_batter_mike_trout,103,age_bat
+statcast_batter_mike_trout,104,n_thruorder_pitcher
+statcast_batter_mike_trout,105,n_priorpa_thisgame_player_at_bat
+statcast_batter_mike_trout,106,pitcher_days_since_prev_game
+statcast_batter_mike_trout,107,batter_days_since_prev_game
+statcast_batter_mike_trout,108,pitcher_days_until_next_game
+statcast_batter_mike_trout,109,batter_days_until_next_game
+statcast_batter_mike_trout,110,api_break_z_with_gravity
+statcast_batter_mike_trout,111,api_break_x_arm
+statcast_batter_mike_trout,112,api_break_x_batter_in
+statcast_batter_mike_trout,113,arm_angle
+statcast_batter_mike_trout,114,attack_angle
+statcast_batter_mike_trout,115,attack_direction
+statcast_batter_mike_trout,116,swing_path_tilt
+statcast_batter_mike_trout,117,intercept_ball_minus_batter_pos_x_inches
+statcast_batter_mike_trout,118,intercept_ball_minus_batter_pos_y_inches
+statcast_catcher_poptime,1,entity_name
+statcast_catcher_poptime,2,entity_id
+statcast_catcher_poptime,3,team_id
+statcast_catcher_poptime,4,age
+statcast_catcher_poptime,5,maxeff_arm_2b_3b_sba
+statcast_catcher_poptime,6,exchange_2b_3b_sba
+statcast_catcher_poptime,7,pop_2b_sba_count
+statcast_catcher_poptime,8,pop_2b_sba
+statcast_catcher_poptime,9,pop_2b_cs
+statcast_catcher_poptime,10,pop_2b_sb
+statcast_catcher_poptime,11,pop_3b_sba_count
+statcast_catcher_poptime,12,pop_3b_sba
+statcast_catcher_poptime,13,pop_3b_cs
+statcast_catcher_poptime,14,pop_3b_sb
+statcast_oaa_outfield,1,"last_name, first_name"
+statcast_oaa_outfield,2,player_id
+statcast_oaa_outfield,3,display_team_name
+statcast_oaa_outfield,4,year
+statcast_oaa_outfield,5,primary_pos_formatted
+statcast_oaa_outfield,6,fielding_runs_prevented
+statcast_oaa_outfield,7,outs_above_average
+statcast_oaa_outfield,8,outs_above_average_infront
+statcast_oaa_outfield,9,outs_above_average_lateral_toward3bline
+statcast_oaa_outfield,10,outs_above_average_lateral_toward1bline
+statcast_oaa_outfield,11,outs_above_average_behind
+statcast_oaa_outfield,12,outs_above_average_rhh
+statcast_oaa_outfield,13,outs_above_average_lhh
+statcast_oaa_outfield,14,actual_success_rate_formatted
+statcast_oaa_outfield,15,adj_estimated_success_rate_formatted
+statcast_oaa_outfield,16,diff_success_rate_formatted
+statcast_outfield_catch_prob,1,"last_name, first_name"
+statcast_outfield_catch_prob,2,player_id
+statcast_outfield_catch_prob,3,oaa
+statcast_outfield_catch_prob,4,n_fieldout_5stars
+statcast_outfield_catch_prob,5,n_opp_5stars
+statcast_outfield_catch_prob,6,n_5star_percent
+statcast_outfield_catch_prob,7,n_fieldout_4stars
+statcast_outfield_catch_prob,8,n_opp_4stars
+statcast_outfield_catch_prob,9,n_4star_percent
+statcast_outfield_catch_prob,10,n_fieldout_3stars
+statcast_outfield_catch_prob,11,n_opp_3stars
+statcast_outfield_catch_prob,12,n_3star_percent
+statcast_outfield_catch_prob,13,n_fieldout_2stars
+statcast_outfield_catch_prob,14,n_opp_2stars
+statcast_outfield_catch_prob,15,n_2star_percent
+statcast_outfield_catch_prob,16,n_fieldout_1stars
+statcast_outfield_catch_prob,17,n_opp_1stars
+statcast_outfield_catch_prob,18,n_1star_percent
+statcast_outfielder_jump,1,"last_name, first_name"
+statcast_outfielder_jump,2,resp_fielder_id
+statcast_outfielder_jump,3,year
+statcast_outfielder_jump,4,outs_above_average
+statcast_outfielder_jump,5,outs_per_play
+statcast_outfielder_jump,6,rel_league_burst_distance
+statcast_outfielder_jump,7,rel_league_reaction_distance
+statcast_outfielder_jump,8,rel_league_routing_distance
+statcast_outfielder_jump,9,rel_league_bootup_distance
+statcast_outfielder_jump,10,f_bootup_distance
+statcast_outfielder_jump,11,n
+statcast_outfielder_jump,12,n_outs
+statcast_pitcher_gerrit_cole,1,pitch_type
+statcast_pitcher_gerrit_cole,2,game_date
+statcast_pitcher_gerrit_cole,3,release_speed
+statcast_pitcher_gerrit_cole,4,release_pos_x
+statcast_pitcher_gerrit_cole,5,release_pos_z
+statcast_pitcher_gerrit_cole,6,player_name
+statcast_pitcher_gerrit_cole,7,batter
+statcast_pitcher_gerrit_cole,8,pitcher
+statcast_pitcher_gerrit_cole,9,events
+statcast_pitcher_gerrit_cole,10,description
+statcast_pitcher_gerrit_cole,11,spin_dir
+statcast_pitcher_gerrit_cole,12,spin_rate_deprecated
+statcast_pitcher_gerrit_cole,13,break_angle_deprecated
+statcast_pitcher_gerrit_cole,14,break_length_deprecated
+statcast_pitcher_gerrit_cole,15,zone
+statcast_pitcher_gerrit_cole,16,des
+statcast_pitcher_gerrit_cole,17,game_type
+statcast_pitcher_gerrit_cole,18,stand
+statcast_pitcher_gerrit_cole,19,p_throws
+statcast_pitcher_gerrit_cole,20,home_team
+statcast_pitcher_gerrit_cole,21,away_team
+statcast_pitcher_gerrit_cole,22,type
+statcast_pitcher_gerrit_cole,23,hit_location
+statcast_pitcher_gerrit_cole,24,bb_type
+statcast_pitcher_gerrit_cole,25,balls
+statcast_pitcher_gerrit_cole,26,strikes
+statcast_pitcher_gerrit_cole,27,game_year
+statcast_pitcher_gerrit_cole,28,pfx_x
+statcast_pitcher_gerrit_cole,29,pfx_z
+statcast_pitcher_gerrit_cole,30,plate_x
+statcast_pitcher_gerrit_cole,31,plate_z
+statcast_pitcher_gerrit_cole,32,on_3b
+statcast_pitcher_gerrit_cole,33,on_2b
+statcast_pitcher_gerrit_cole,34,on_1b
+statcast_pitcher_gerrit_cole,35,outs_when_up
+statcast_pitcher_gerrit_cole,36,inning
+statcast_pitcher_gerrit_cole,37,inning_topbot
+statcast_pitcher_gerrit_cole,38,hc_x
+statcast_pitcher_gerrit_cole,39,hc_y
+statcast_pitcher_gerrit_cole,40,tfs_deprecated
+statcast_pitcher_gerrit_cole,41,tfs_zulu_deprecated
+statcast_pitcher_gerrit_cole,42,umpire
+statcast_pitcher_gerrit_cole,43,sv_id
+statcast_pitcher_gerrit_cole,44,vx0
+statcast_pitcher_gerrit_cole,45,vy0
+statcast_pitcher_gerrit_cole,46,vz0
+statcast_pitcher_gerrit_cole,47,ax
+statcast_pitcher_gerrit_cole,48,ay
+statcast_pitcher_gerrit_cole,49,az
+statcast_pitcher_gerrit_cole,50,sz_top
+statcast_pitcher_gerrit_cole,51,sz_bot
+statcast_pitcher_gerrit_cole,52,hit_distance_sc
+statcast_pitcher_gerrit_cole,53,launch_speed
+statcast_pitcher_gerrit_cole,54,launch_angle
+statcast_pitcher_gerrit_cole,55,effective_speed
+statcast_pitcher_gerrit_cole,56,release_spin_rate
+statcast_pitcher_gerrit_cole,57,release_extension
+statcast_pitcher_gerrit_cole,58,game_pk
+statcast_pitcher_gerrit_cole,59,fielder_2
+statcast_pitcher_gerrit_cole,60,fielder_3
+statcast_pitcher_gerrit_cole,61,fielder_4
+statcast_pitcher_gerrit_cole,62,fielder_5
+statcast_pitcher_gerrit_cole,63,fielder_6
+statcast_pitcher_gerrit_cole,64,fielder_7
+statcast_pitcher_gerrit_cole,65,fielder_8
+statcast_pitcher_gerrit_cole,66,fielder_9
+statcast_pitcher_gerrit_cole,67,release_pos_y
+statcast_pitcher_gerrit_cole,68,estimated_ba_using_speedangle
+statcast_pitcher_gerrit_cole,69,estimated_woba_using_speedangle
+statcast_pitcher_gerrit_cole,70,woba_value
+statcast_pitcher_gerrit_cole,71,woba_denom
+statcast_pitcher_gerrit_cole,72,babip_value
+statcast_pitcher_gerrit_cole,73,iso_value
+statcast_pitcher_gerrit_cole,74,launch_speed_angle
+statcast_pitcher_gerrit_cole,75,at_bat_number
+statcast_pitcher_gerrit_cole,76,pitch_number
+statcast_pitcher_gerrit_cole,77,pitch_name
+statcast_pitcher_gerrit_cole,78,home_score
+statcast_pitcher_gerrit_cole,79,away_score
+statcast_pitcher_gerrit_cole,80,bat_score
+statcast_pitcher_gerrit_cole,81,fld_score
+statcast_pitcher_gerrit_cole,82,post_away_score
+statcast_pitcher_gerrit_cole,83,post_home_score
+statcast_pitcher_gerrit_cole,84,post_bat_score
+statcast_pitcher_gerrit_cole,85,post_fld_score
+statcast_pitcher_gerrit_cole,86,if_fielding_alignment
+statcast_pitcher_gerrit_cole,87,of_fielding_alignment
+statcast_pitcher_gerrit_cole,88,spin_axis
+statcast_pitcher_gerrit_cole,89,delta_home_win_exp
+statcast_pitcher_gerrit_cole,90,delta_run_exp
+statcast_pitcher_gerrit_cole,91,bat_speed
+statcast_pitcher_gerrit_cole,92,swing_length
+statcast_pitcher_gerrit_cole,93,estimated_slg_using_speedangle
+statcast_pitcher_gerrit_cole,94,delta_pitcher_run_exp
+statcast_pitcher_gerrit_cole,95,hyper_speed
+statcast_pitcher_gerrit_cole,96,home_score_diff
+statcast_pitcher_gerrit_cole,97,bat_score_diff
+statcast_pitcher_gerrit_cole,98,home_win_exp
+statcast_pitcher_gerrit_cole,99,bat_win_exp
+statcast_pitcher_gerrit_cole,100,age_pit_legacy
+statcast_pitcher_gerrit_cole,101,age_bat_legacy
+statcast_pitcher_gerrit_cole,102,age_pit
+statcast_pitcher_gerrit_cole,103,age_bat
+statcast_pitcher_gerrit_cole,104,n_thruorder_pitcher
+statcast_pitcher_gerrit_cole,105,n_priorpa_thisgame_player_at_bat
+statcast_pitcher_gerrit_cole,106,pitcher_days_since_prev_game
+statcast_pitcher_gerrit_cole,107,batter_days_since_prev_game
+statcast_pitcher_gerrit_cole,108,pitcher_days_until_next_game
+statcast_pitcher_gerrit_cole,109,batter_days_until_next_game
+statcast_pitcher_gerrit_cole,110,api_break_z_with_gravity
+statcast_pitcher_gerrit_cole,111,api_break_x_arm
+statcast_pitcher_gerrit_cole,112,api_break_x_batter_in
+statcast_pitcher_gerrit_cole,113,arm_angle
+statcast_pitcher_gerrit_cole,114,attack_angle
+statcast_pitcher_gerrit_cole,115,attack_direction
+statcast_pitcher_gerrit_cole,116,swing_path_tilt
+statcast_pitcher_gerrit_cole,117,intercept_ball_minus_batter_pos_x_inches
+statcast_pitcher_gerrit_cole,118,intercept_ball_minus_batter_pos_y_inches
+team_batting,1,teamIDfg
+team_batting,2,Season
+team_batting,3,Team
+team_batting,4,Age
+team_batting,5,G
+team_batting,6,AB
+team_batting,7,PA
+team_batting,8,H
+team_batting,9,1B
+team_batting,10,2B
+team_batting,11,3B
+team_batting,12,HR
+team_batting,13,R
+team_batting,14,RBI
+team_batting,15,BB
+team_batting,16,IBB
+team_batting,17,SO
+team_batting,18,HBP
+team_batting,19,SF
+team_batting,20,SH
+team_batting,21,GDP
+team_batting,22,SB
+team_batting,23,CS
+team_batting,24,AVG
+team_batting,25,GB
+team_batting,26,FB
+team_batting,27,LD
+team_batting,28,IFFB
+team_batting,29,Pitches
+team_batting,30,Balls
+team_batting,31,Strikes
+team_batting,32,IFH
+team_batting,33,BU
+team_batting,34,BUH
+team_batting,35,BB%
+team_batting,36,K%
+team_batting,37,BB/K
+team_batting,38,OBP
+team_batting,39,SLG
+team_batting,40,OPS
+team_batting,41,ISO
+team_batting,42,BABIP
+team_batting,43,GB/FB
+team_batting,44,LD%
+team_batting,45,GB%
+team_batting,46,FB%
+team_batting,47,IFFB%
+team_batting,48,HR/FB
+team_batting,49,IFH%
+team_batting,50,BUH%
+team_batting,51,wOBA
+team_batting,52,wRAA
+team_batting,53,wRC
+team_batting,54,Bat
+team_batting,55,Fld
+team_batting,56,Rep
+team_batting,57,Pos
+team_batting,58,RAR
+team_batting,59,WAR
+team_batting,60,Dol
+team_batting,61,Spd
+team_batting,62,wRC+
+team_batting,63,WPA
+team_batting,64,-WPA
+team_batting,65,+WPA
+team_batting,66,RE24
+team_batting,67,REW
+team_batting,68,pLI
+team_batting,69,phLI
+team_batting,70,PH
+team_batting,71,WPA/LI
+team_batting,72,Clutch
+team_batting,73,FB% (Pitch)
+team_batting,74,FBv
+team_batting,75,SL%
+team_batting,76,SLv
+team_batting,77,CT%
+team_batting,78,CTv
+team_batting,79,CB%
+team_batting,80,CBv
+team_batting,81,CH%
+team_batting,82,CHv
+team_batting,83,SF%
+team_batting,84,SFv
+team_batting,85,KN%
+team_batting,86,KNv
+team_batting,87,XX%
+team_batting,88,PO%
+team_batting,89,wFB
+team_batting,90,wSL
+team_batting,91,wCT
+team_batting,92,wCB
+team_batting,93,wCH
+team_batting,94,wSF
+team_batting,95,wKN
+team_batting,96,wFB/C
+team_batting,97,wSL/C
+team_batting,98,wCT/C
+team_batting,99,wCB/C
+team_batting,100,wCH/C
+team_batting,101,wSF/C
+team_batting,102,wKN/C
+team_batting,103,O-Swing%
+team_batting,104,Z-Swing%
+team_batting,105,Swing%
+team_batting,106,O-Contact%
+team_batting,107,Z-Contact%
+team_batting,108,Contact%
+team_batting,109,Zone%
+team_batting,110,F-Strike%
+team_batting,111,SwStr%
+team_batting,112,BsR
+team_batting,113,FA% (sc)
+team_batting,114,FT% (sc)
+team_batting,115,FC% (sc)
+team_batting,116,FS% (sc)
+team_batting,117,FO% (sc)
+team_batting,118,SI% (sc)
+team_batting,119,SL% (sc)
+team_batting,120,CU% (sc)
+team_batting,121,KC% (sc)
+team_batting,122,EP% (sc)
+team_batting,123,CH% (sc)
+team_batting,124,SC% (sc)
+team_batting,125,KN% (sc)
+team_batting,126,UN% (sc)
+team_batting,127,vFA (sc)
+team_batting,128,vFT (sc)
+team_batting,129,vFC (sc)
+team_batting,130,vFS (sc)
+team_batting,131,vFO (sc)
+team_batting,132,vSI (sc)
+team_batting,133,vSL (sc)
+team_batting,134,vCU (sc)
+team_batting,135,vKC (sc)
+team_batting,136,vEP (sc)
+team_batting,137,vCH (sc)
+team_batting,138,vSC (sc)
+team_batting,139,vKN (sc)
+team_batting,140,FA-X (sc)
+team_batting,141,FT-X (sc)
+team_batting,142,FC-X (sc)
+team_batting,143,FS-X (sc)
+team_batting,144,FO-X (sc)
+team_batting,145,SI-X (sc)
+team_batting,146,SL-X (sc)
+team_batting,147,CU-X (sc)
+team_batting,148,KC-X (sc)
+team_batting,149,EP-X (sc)
+team_batting,150,CH-X (sc)
+team_batting,151,SC-X (sc)
+team_batting,152,KN-X (sc)
+team_batting,153,FA-Z (sc)
+team_batting,154,FT-Z (sc)
+team_batting,155,FC-Z (sc)
+team_batting,156,FS-Z (sc)
+team_batting,157,FO-Z (sc)
+team_batting,158,SI-Z (sc)
+team_batting,159,SL-Z (sc)
+team_batting,160,CU-Z (sc)
+team_batting,161,KC-Z (sc)
+team_batting,162,EP-Z (sc)
+team_batting,163,CH-Z (sc)
+team_batting,164,SC-Z (sc)
+team_batting,165,KN-Z (sc)
+team_batting,166,wFA (sc)
+team_batting,167,wFT (sc)
+team_batting,168,wFC (sc)
+team_batting,169,wFS (sc)
+team_batting,170,wFO (sc)
+team_batting,171,wSI (sc)
+team_batting,172,wSL (sc)
+team_batting,173,wCU (sc)
+team_batting,174,wKC (sc)
+team_batting,175,wEP (sc)
+team_batting,176,wCH (sc)
+team_batting,177,wSC (sc)
+team_batting,178,wKN (sc)
+team_batting,179,wFA/C (sc)
+team_batting,180,wFT/C (sc)
+team_batting,181,wFC/C (sc)
+team_batting,182,wFS/C (sc)
+team_batting,183,wFO/C (sc)
+team_batting,184,wSI/C (sc)
+team_batting,185,wSL/C (sc)
+team_batting,186,wCU/C (sc)
+team_batting,187,wKC/C (sc)
+team_batting,188,wEP/C (sc)
+team_batting,189,wCH/C (sc)
+team_batting,190,wSC/C (sc)
+team_batting,191,wKN/C (sc)
+team_batting,192,O-Swing% (sc)
+team_batting,193,Z-Swing% (sc)
+team_batting,194,Swing% (sc)
+team_batting,195,O-Contact% (sc)
+team_batting,196,Z-Contact% (sc)
+team_batting,197,Contact% (sc)
+team_batting,198,Zone% (sc)
+team_batting,199,Pace
+team_batting,200,Def
+team_batting,201,wSB
+team_batting,202,UBR
+team_batting,203,Age Rng
+team_batting,204,Off
+team_batting,205,Lg
+team_batting,206,wGDP
+team_batting,207,Pull%
+team_batting,208,Cent%
+team_batting,209,Oppo%
+team_batting,210,Soft%
+team_batting,211,Med%
+team_batting,212,Hard%
+team_batting,213,TTO%
+team_batting,214,CH% (pi)
+team_batting,215,CS% (pi)
+team_batting,216,CU% (pi)
+team_batting,217,FA% (pi)
+team_batting,218,FC% (pi)
+team_batting,219,FS% (pi)
+team_batting,220,KN% (pi)
+team_batting,221,SB% (pi)
+team_batting,222,SI% (pi)
+team_batting,223,SL% (pi)
+team_batting,224,XX% (pi)
+team_batting,225,vCH (pi)
+team_batting,226,vCS (pi)
+team_batting,227,vCU (pi)
+team_batting,228,vFA (pi)
+team_batting,229,vFC (pi)
+team_batting,230,vFS (pi)
+team_batting,231,vKN (pi)
+team_batting,232,vSB (pi)
+team_batting,233,vSI (pi)
+team_batting,234,vSL (pi)
+team_batting,235,vXX (pi)
+team_batting,236,CH-X (pi)
+team_batting,237,CS-X (pi)
+team_batting,238,CU-X (pi)
+team_batting,239,FA-X (pi)
+team_batting,240,FC-X (pi)
+team_batting,241,FS-X (pi)
+team_batting,242,KN-X (pi)
+team_batting,243,SB-X (pi)
+team_batting,244,SI-X (pi)
+team_batting,245,SL-X (pi)
+team_batting,246,XX-X (pi)
+team_batting,247,CH-Z (pi)
+team_batting,248,CS-Z (pi)
+team_batting,249,CU-Z (pi)
+team_batting,250,FA-Z (pi)
+team_batting,251,FC-Z (pi)
+team_batting,252,FS-Z (pi)
+team_batting,253,KN-Z (pi)
+team_batting,254,SB-Z (pi)
+team_batting,255,SI-Z (pi)
+team_batting,256,SL-Z (pi)
+team_batting,257,XX-Z (pi)
+team_batting,258,wCH (pi)
+team_batting,259,wCS (pi)
+team_batting,260,wCU (pi)
+team_batting,261,wFA (pi)
+team_batting,262,wFC (pi)
+team_batting,263,wFS (pi)
+team_batting,264,wKN (pi)
+team_batting,265,wSB (pi)
+team_batting,266,wSI (pi)
+team_batting,267,wSL (pi)
+team_batting,268,wXX (pi)
+team_batting,269,wCH/C (pi)
+team_batting,270,wCS/C (pi)
+team_batting,271,wCU/C (pi)
+team_batting,272,wFA/C (pi)
+team_batting,273,wFC/C (pi)
+team_batting,274,wFS/C (pi)
+team_batting,275,wKN/C (pi)
+team_batting,276,wSB/C (pi)
+team_batting,277,wSI/C (pi)
+team_batting,278,wSL/C (pi)
+team_batting,279,wXX/C (pi)
+team_batting,280,O-Swing% (pi)
+team_batting,281,Z-Swing% (pi)
+team_batting,282,Swing% (pi)
+team_batting,283,O-Contact% (pi)
+team_batting,284,Z-Contact% (pi)
+team_batting,285,Contact% (pi)
+team_batting,286,Zone% (pi)
+team_batting,287,Pace (pi)
+team_batting,288,FRM
+team_batting,289,AVG+
+team_batting,290,BB%+
+team_batting,291,K%+
+team_batting,292,OBP+
+team_batting,293,SLG+
+team_batting,294,ISO+
+team_batting,295,BABIP+
+team_batting,296,LD+%
+team_batting,297,GB%+
+team_batting,298,FB%+
+team_batting,299,HR/FB%+
+team_batting,300,Pull%+
+team_batting,301,Cent%+
+team_batting,302,Oppo%+
+team_batting,303,Soft%+
+team_batting,304,Med%+
+team_batting,305,Hard%+
+team_batting,306,EV
+team_batting,307,LA
+team_batting,308,Barrels
+team_batting,309,Barrel%
+team_batting,310,maxEV
+team_batting,311,HardHit
+team_batting,312,HardHit%
+team_batting,313,Events
+team_batting,314,CStr%
+team_batting,315,CSW%
+team_batting,316,xBA
+team_batting,317,xSLG
+team_batting,318,xwOBA
+team_batting,319,L-WAR
+team_pitching,1,teamIDfg
+team_pitching,2,Season
+team_pitching,3,Team
+team_pitching,4,Age
+team_pitching,5,W
+team_pitching,6,L
+team_pitching,7,ERA
+team_pitching,8,G
+team_pitching,9,GS
+team_pitching,10,CG
+team_pitching,11,ShO
+team_pitching,12,SV
+team_pitching,13,BS
+team_pitching,14,IP
+team_pitching,15,TBF
+team_pitching,16,H
+team_pitching,17,R
+team_pitching,18,ER
+team_pitching,19,HR
+team_pitching,20,BB
+team_pitching,21,IBB
+team_pitching,22,HBP
+team_pitching,23,WP
+team_pitching,24,BK
+team_pitching,25,SO
+team_pitching,26,GB
+team_pitching,27,FB
+team_pitching,28,LD
+team_pitching,29,IFFB
+team_pitching,30,Balls
+team_pitching,31,Strikes
+team_pitching,32,Pitches
+team_pitching,33,RS
+team_pitching,34,IFH
+team_pitching,35,BU
+team_pitching,36,BUH
+team_pitching,37,K/9
+team_pitching,38,BB/9
+team_pitching,39,K/BB
+team_pitching,40,H/9
+team_pitching,41,HR/9
+team_pitching,42,AVG
+team_pitching,43,WHIP
+team_pitching,44,BABIP
+team_pitching,45,LOB%
+team_pitching,46,FIP
+team_pitching,47,GB/FB
+team_pitching,48,LD%
+team_pitching,49,GB%
+team_pitching,50,FB%
+team_pitching,51,IFFB%
+team_pitching,52,HR/FB
+team_pitching,53,IFH%
+team_pitching,54,BUH%
+team_pitching,55,Starting
+team_pitching,56,Start-IP
+team_pitching,57,Relieving
+team_pitching,58,Relief-IP
+team_pitching,59,RAR
+team_pitching,60,WAR
+team_pitching,61,Dollars
+team_pitching,62,tERA
+team_pitching,63,xFIP
+team_pitching,64,WPA
+team_pitching,65,-WPA
+team_pitching,66,+WPA
+team_pitching,67,RE24
+team_pitching,68,REW
+team_pitching,69,pLI
+team_pitching,70,inLI
+team_pitching,71,gmLI
+team_pitching,72,exLI
+team_pitching,73,Pulls
+team_pitching,74,WPA/LI
+team_pitching,75,Clutch
+team_pitching,76,FB% 2
+team_pitching,77,FBv
+team_pitching,78,SL%
+team_pitching,79,SLv
+team_pitching,80,CT%
+team_pitching,81,CTv
+team_pitching,82,CB%
+team_pitching,83,CBv
+team_pitching,84,CH%
+team_pitching,85,CHv
+team_pitching,86,SF%
+team_pitching,87,SFv
+team_pitching,88,KN%
+team_pitching,89,KNv
+team_pitching,90,XX%
+team_pitching,91,PO%
+team_pitching,92,wFB
+team_pitching,93,wSL
+team_pitching,94,wCT
+team_pitching,95,wCB
+team_pitching,96,wCH
+team_pitching,97,wSF
+team_pitching,98,wKN
+team_pitching,99,wFB/C
+team_pitching,100,wSL/C
+team_pitching,101,wCT/C
+team_pitching,102,wCB/C
+team_pitching,103,wCH/C
+team_pitching,104,wSF/C
+team_pitching,105,wKN/C
+team_pitching,106,O-Swing%
+team_pitching,107,Z-Swing%
+team_pitching,108,Swing%
+team_pitching,109,O-Contact%
+team_pitching,110,Z-Contact%
+team_pitching,111,Contact%
+team_pitching,112,Zone%
+team_pitching,113,F-Strike%
+team_pitching,114,SwStr%
+team_pitching,115,HLD
+team_pitching,116,SD
+team_pitching,117,MD
+team_pitching,118,ERA-
+team_pitching,119,FIP-
+team_pitching,120,xFIP-
+team_pitching,121,K%
+team_pitching,122,BB%
+team_pitching,123,SIERA
+team_pitching,124,RS/9
+team_pitching,125,E-F
+team_pitching,126,FA% (sc)
+team_pitching,127,FT% (sc)
+team_pitching,128,FC% (sc)
+team_pitching,129,FS% (sc)
+team_pitching,130,FO% (sc)
+team_pitching,131,SI% (sc)
+team_pitching,132,SL% (sc)
+team_pitching,133,CU% (sc)
+team_pitching,134,KC% (sc)
+team_pitching,135,EP% (sc)
+team_pitching,136,CH% (sc)
+team_pitching,137,SC% (sc)
+team_pitching,138,KN% (sc)
+team_pitching,139,UN% (sc)
+team_pitching,140,vFA (sc)
+team_pitching,141,vFT (sc)
+team_pitching,142,vFC (sc)
+team_pitching,143,vFS (sc)
+team_pitching,144,vFO (sc)
+team_pitching,145,vSI (sc)
+team_pitching,146,vSL (sc)
+team_pitching,147,vCU (sc)
+team_pitching,148,vKC (sc)
+team_pitching,149,vEP (sc)
+team_pitching,150,vCH (sc)
+team_pitching,151,vSC (sc)
+team_pitching,152,vKN (sc)
+team_pitching,153,FA-X (sc)
+team_pitching,154,FT-X (sc)
+team_pitching,155,FC-X (sc)
+team_pitching,156,FS-X (sc)
+team_pitching,157,FO-X (sc)
+team_pitching,158,SI-X (sc)
+team_pitching,159,SL-X (sc)
+team_pitching,160,CU-X (sc)
+team_pitching,161,KC-X (sc)
+team_pitching,162,EP-X (sc)
+team_pitching,163,CH-X (sc)
+team_pitching,164,SC-X (sc)
+team_pitching,165,KN-X (sc)
+team_pitching,166,FA-Z (sc)
+team_pitching,167,FT-Z (sc)
+team_pitching,168,FC-Z (sc)
+team_pitching,169,FS-Z (sc)
+team_pitching,170,FO-Z (sc)
+team_pitching,171,SI-Z (sc)
+team_pitching,172,SL-Z (sc)
+team_pitching,173,CU-Z (sc)
+team_pitching,174,KC-Z (sc)
+team_pitching,175,EP-Z (sc)
+team_pitching,176,CH-Z (sc)
+team_pitching,177,SC-Z (sc)
+team_pitching,178,KN-Z (sc)
+team_pitching,179,wFA (sc)
+team_pitching,180,wFT (sc)
+team_pitching,181,wFC (sc)
+team_pitching,182,wFS (sc)
+team_pitching,183,wFO (sc)
+team_pitching,184,wSI (sc)
+team_pitching,185,wSL (sc)
+team_pitching,186,wCU (sc)
+team_pitching,187,wKC (sc)
+team_pitching,188,wEP (sc)
+team_pitching,189,wCH (sc)
+team_pitching,190,wSC (sc)
+team_pitching,191,wKN (sc)
+team_pitching,192,wFA/C (sc)
+team_pitching,193,wFT/C (sc)
+team_pitching,194,wFC/C (sc)
+team_pitching,195,wFS/C (sc)
+team_pitching,196,wFO/C (sc)
+team_pitching,197,wSI/C (sc)
+team_pitching,198,wSL/C (sc)
+team_pitching,199,wCU/C (sc)
+team_pitching,200,wKC/C (sc)
+team_pitching,201,wEP/C (sc)
+team_pitching,202,wCH/C (sc)
+team_pitching,203,wSC/C (sc)
+team_pitching,204,wKN/C (sc)
+team_pitching,205,O-Swing% (sc)
+team_pitching,206,Z-Swing% (sc)
+team_pitching,207,Swing% (sc)
+team_pitching,208,O-Contact% (sc)
+team_pitching,209,Z-Contact% (sc)
+team_pitching,210,Contact% (sc)
+team_pitching,211,Zone% (sc)
+team_pitching,212,Pace
+team_pitching,213,RA9-WAR
+team_pitching,214,BIP-Wins
+team_pitching,215,LOB-Wins
+team_pitching,216,FDP-Wins
+team_pitching,217,Age Rng
+team_pitching,218,K-BB%
+team_pitching,219,Pull%
+team_pitching,220,Cent%
+team_pitching,221,Oppo%
+team_pitching,222,Soft%
+team_pitching,223,Med%
+team_pitching,224,Hard%
+team_pitching,225,kwERA
+team_pitching,226,TTO%
+team_pitching,227,CH% (pi)
+team_pitching,228,CS% (pi)
+team_pitching,229,CU% (pi)
+team_pitching,230,FA% (pi)
+team_pitching,231,FC% (pi)
+team_pitching,232,FS% (pi)
+team_pitching,233,KN% (pi)
+team_pitching,234,SB% (pi)
+team_pitching,235,SI% (pi)
+team_pitching,236,SL% (pi)
+team_pitching,237,XX% (pi)
+team_pitching,238,vCH (pi)
+team_pitching,239,vCS (pi)
+team_pitching,240,vCU (pi)
+team_pitching,241,vFA (pi)
+team_pitching,242,vFC (pi)
+team_pitching,243,vFS (pi)
+team_pitching,244,vKN (pi)
+team_pitching,245,vSB (pi)
+team_pitching,246,vSI (pi)
+team_pitching,247,vSL (pi)
+team_pitching,248,vXX (pi)
+team_pitching,249,CH-X (pi)
+team_pitching,250,CS-X (pi)
+team_pitching,251,CU-X (pi)
+team_pitching,252,FA-X (pi)
+team_pitching,253,FC-X (pi)
+team_pitching,254,FS-X (pi)
+team_pitching,255,KN-X (pi)
+team_pitching,256,SB-X (pi)
+team_pitching,257,SI-X (pi)
+team_pitching,258,SL-X (pi)
+team_pitching,259,XX-X (pi)
+team_pitching,260,CH-Z (pi)
+team_pitching,261,CS-Z (pi)
+team_pitching,262,CU-Z (pi)
+team_pitching,263,FA-Z (pi)
+team_pitching,264,FC-Z (pi)
+team_pitching,265,FS-Z (pi)
+team_pitching,266,KN-Z (pi)
+team_pitching,267,SB-Z (pi)
+team_pitching,268,SI-Z (pi)
+team_pitching,269,SL-Z (pi)
+team_pitching,270,XX-Z (pi)
+team_pitching,271,wCH (pi)
+team_pitching,272,wCS (pi)
+team_pitching,273,wCU (pi)
+team_pitching,274,wFA (pi)
+team_pitching,275,wFC (pi)
+team_pitching,276,wFS (pi)
+team_pitching,277,wKN (pi)
+team_pitching,278,wSB (pi)
+team_pitching,279,wSI (pi)
+team_pitching,280,wSL (pi)
+team_pitching,281,wXX (pi)
+team_pitching,282,wCH/C (pi)
+team_pitching,283,wCS/C (pi)
+team_pitching,284,wCU/C (pi)
+team_pitching,285,wFA/C (pi)
+team_pitching,286,wFC/C (pi)
+team_pitching,287,wFS/C (pi)
+team_pitching,288,wKN/C (pi)
+team_pitching,289,wSB/C (pi)
+team_pitching,290,wSI/C (pi)
+team_pitching,291,wSL/C (pi)
+team_pitching,292,wXX/C (pi)
+team_pitching,293,O-Swing% (pi)
+team_pitching,294,Z-Swing% (pi)
+team_pitching,295,Swing% (pi)
+team_pitching,296,O-Contact% (pi)
+team_pitching,297,Z-Contact% (pi)
+team_pitching,298,Contact% (pi)
+team_pitching,299,Zone% (pi)
+team_pitching,300,Pace (pi)
+team_pitching,301,FRM
+team_pitching,302,K/9+
+team_pitching,303,BB/9+
+team_pitching,304,K/BB+
+team_pitching,305,H/9+
+team_pitching,306,HR/9+
+team_pitching,307,AVG+
+team_pitching,308,WHIP+
+team_pitching,309,BABIP+
+team_pitching,310,LOB%+
+team_pitching,311,K%+
+team_pitching,312,BB%+
+team_pitching,313,LD%+
+team_pitching,314,GB%+
+team_pitching,315,FB%+
+team_pitching,316,HR/FB%+
+team_pitching,317,Pull%+
+team_pitching,318,Cent%+
+team_pitching,319,Oppo%+
+team_pitching,320,Soft%+
+team_pitching,321,Med%+
+team_pitching,322,Hard%+
+team_pitching,323,EV
+team_pitching,324,LA
+team_pitching,325,Barrels
+team_pitching,326,Barrel%
+team_pitching,327,maxEV
+team_pitching,328,HardHit
+team_pitching,329,HardHit%
+team_pitching,330,Events
+team_pitching,331,CStr%
+team_pitching,332,CSW%
+team_pitching,333,xERA
+team_pitching,334,botERA
+team_pitching,335,botOvr CH
+team_pitching,336,botStf CH
+team_pitching,337,botCmd CH
+team_pitching,338,botOvr CU
+team_pitching,339,botStf CU
+team_pitching,340,botCmd CU
+team_pitching,341,botOvr FA
+team_pitching,342,botStf FA
+team_pitching,343,botCmd FA
+team_pitching,344,botOvr SI
+team_pitching,345,botStf SI
+team_pitching,346,botCmd SI
+team_pitching,347,botOvr SL
+team_pitching,348,botStf SL
+team_pitching,349,botCmd SL
+team_pitching,350,botOvr KC
+team_pitching,351,botStf KC
+team_pitching,352,botCmd KC
+team_pitching,353,botOvr FC
+team_pitching,354,botStf FC
+team_pitching,355,botCmd FC
+team_pitching,356,botOvr FS
+team_pitching,357,botStf FS
+team_pitching,358,botCmd FS
+team_pitching,359,botOvr
+team_pitching,360,botStf
+team_pitching,361,botCmd
+team_pitching,362,botxRV100
+team_pitching,363,Stf+ CH
+team_pitching,364,Loc+ CH
+team_pitching,365,Pit+ CH
+team_pitching,366,Stf+ CU
+team_pitching,367,Loc+ CU
+team_pitching,368,Pit+ CU
+team_pitching,369,Stf+ FA
+team_pitching,370,Loc+ FA
+team_pitching,371,Pit+ FA
+team_pitching,372,Stf+ SI
+team_pitching,373,Loc+ SI
+team_pitching,374,Pit+ SI
+team_pitching,375,Stf+ SL
+team_pitching,376,Loc+ SL
+team_pitching,377,Pit+ SL
+team_pitching,378,Stf+ KC
+team_pitching,379,Loc+ KC
+team_pitching,380,Pit+ KC
+team_pitching,381,Stf+ FC
+team_pitching,382,Loc+ FC
+team_pitching,383,Pit+ FC
+team_pitching,384,Stf+ FS
+team_pitching,385,Loc+ FS
+team_pitching,386,Pit+ FS
+team_pitching,387,Stuff+
+team_pitching,388,Location+
+team_pitching,389,Pitching+
+team_pitching,390,Stf+ FO
+team_pitching,391,Loc+ FO
+team_pitching,392,Pit+ FO

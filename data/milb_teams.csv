@@ -1,0 +1,203 @@
+team_name,team_id,abbreviation,sport_id,sport_name,league_id,league_name,division_id,division_name,parent_org_id,parent_org_name,season,source,source_updated_at
+Buffalo Bisons,422,BUF,11,Triple-A,117,International League,219,International League East,141,Toronto Blue Jays,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Charlotte Knights,494,CLT,11,Triple-A,117,International League,219,International League East,145,Chicago White Sox,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Columbus Clippers,445,COL,11,Triple-A,117,International League,221,International League West,114,Cleveland Guardians,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Durham Bulls,234,DUR,11,Triple-A,117,International League,219,International League East,139,Tampa Bay Rays,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Gwinnett Stripers,431,GWN,11,Triple-A,117,International League,221,International League West,144,Atlanta Braves,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Indianapolis Indians,484,IND,11,Triple-A,117,International League,221,International League West,134,Pittsburgh Pirates,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Iowa Cubs,451,IOW,11,Triple-A,117,International League,221,International League West,112,Chicago Cubs,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Jacksonville Jumbo Shrimp,564,JAX,11,Triple-A,117,International League,219,International League East,146,Miami Marlins,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Lehigh Valley IronPigs,1410,LHV,11,Triple-A,117,International League,219,International League East,143,Philadelphia Phillies,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Louisville Bats,416,LOU,11,Triple-A,117,International League,221,International League West,113,Cincinnati Reds,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Memphis Redbirds,235,MEM,11,Triple-A,117,International League,221,International League West,138,St. Louis Cardinals,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Nashville Sounds,556,NAS,11,Triple-A,117,International League,221,International League West,158,Milwaukee Brewers,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Norfolk Tides,568,NOR,11,Triple-A,117,International League,219,International League East,110,Baltimore Orioles,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Omaha Storm Chasers,541,OMA,11,Triple-A,117,International League,221,International League West,118,Kansas City Royals,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Rochester Red Wings,534,ROC,11,Triple-A,117,International League,219,International League East,120,Washington Nationals,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Scranton/Wilkes-Barre RailRiders,531,SWB,11,Triple-A,117,International League,219,International League East,147,New York Yankees,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+St. Paul Saints,1960,STP,11,Triple-A,117,International League,221,International League West,142,Minnesota Twins,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Syracuse Mets,552,SYR,11,Triple-A,117,International League,219,International League East,121,New York Mets,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Toledo Mud Hens,512,TOL,11,Triple-A,117,International League,221,International League West,116,Detroit Tigers,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Worcester Red Sox,533,WOR,11,Triple-A,117,International League,219,International League East,111,Boston Red Sox,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Albuquerque Isotopes,342,ABQ,11,Triple-A,112,Pacific Coast League,233,Pacific Coast League East,115,Colorado Rockies,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+El Paso Chihuahuas,4904,ELP,11,Triple-A,112,Pacific Coast League,233,Pacific Coast League East,135,San Diego Padres,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Las Vegas Aviators,400,LV,11,Triple-A,112,Pacific Coast League,231,Pacific Coast League West,133,Athletics,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Oklahoma City Comets,238,OKC,11,Triple-A,112,Pacific Coast League,233,Pacific Coast League East,119,Los Angeles Dodgers,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Reno Aces,2310,RNO,11,Triple-A,112,Pacific Coast League,231,Pacific Coast League West,109,Arizona Diamondbacks,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Round Rock Express,102,RR,11,Triple-A,112,Pacific Coast League,233,Pacific Coast League East,140,Texas Rangers,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Sacramento River Cats,105,SAC,11,Triple-A,112,Pacific Coast League,231,Pacific Coast League West,137,San Francisco Giants,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Salt Lake Bees,561,SL,11,Triple-A,112,Pacific Coast League,231,Pacific Coast League West,108,Los Angeles Angels,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Sugar Land Space Cowboys,5434,SUG,11,Triple-A,112,Pacific Coast League,233,Pacific Coast League East,117,Houston Astros,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Tacoma Rainiers,529,TAC,11,Triple-A,112,Pacific Coast League,231,Pacific Coast League West,136,Seattle Mariners,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Akron RubberDucks,402,AKR,12,Double-A,113,Eastern League,213,Eastern League Southwest,114,Cleveland Guardians,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Altoona Curve,452,ALT,12,Double-A,113,Eastern League,213,Eastern League Southwest,134,Pittsburgh Pirates,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Binghamton Rumble Ponies,505,BNG,12,Double-A,113,Eastern League,212,Eastern League Northeast,121,New York Mets,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Chesapeake Baysox,418,CHE,12,Double-A,113,Eastern League,213,Eastern League Southwest,110,Baltimore Orioles,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Erie SeaWolves,106,ERI,12,Double-A,113,Eastern League,213,Eastern League Southwest,116,Detroit Tigers,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Harrisburg Senators,547,HBG,12,Double-A,113,Eastern League,213,Eastern League Southwest,120,Washington Nationals,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Hartford Yard Goats,538,HFD,12,Double-A,113,Eastern League,212,Eastern League Northeast,115,Colorado Rockies,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+New Hampshire Fisher Cats,463,NH,12,Double-A,113,Eastern League,212,Eastern League Northeast,141,Toronto Blue Jays,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Portland Sea Dogs,546,POR,12,Double-A,113,Eastern League,212,Eastern League Northeast,111,Boston Red Sox,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Reading Fightin Phils,522,REA,12,Double-A,113,Eastern League,212,Eastern League Northeast,143,Philadelphia Phillies,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Richmond Flying Squirrels,3410,RIC,12,Double-A,113,Eastern League,213,Eastern League Southwest,137,San Francisco Giants,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Somerset Patriots,1956,SOM,12,Double-A,113,Eastern League,212,Eastern League Northeast,147,New York Yankees,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Biloxi Shuckers,5015,BLX,12,Double-A,111,Southern League,240,Southern League South,158,Milwaukee Brewers,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Birmingham Barons,247,BIR,12,Double-A,111,Southern League,239,Southern League North,145,Chicago White Sox,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Chattanooga Lookouts,498,CHA,12,Double-A,111,Southern League,239,Southern League North,113,Cincinnati Reds,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Columbus Clingstones,6325,COL,12,Double-A,111,Southern League,240,Southern League South,144,Atlanta Braves,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Knoxville Smokies,553,KNX,12,Double-A,111,Southern League,239,Southern League North,112,Chicago Cubs,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Montgomery Biscuits,421,MTG,12,Double-A,111,Southern League,240,Southern League South,139,Tampa Bay Rays,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Pensacola Blue Wahoos,4124,PNS,12,Double-A,111,Southern League,240,Southern League South,146,Miami Marlins,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Rocket City Trash Pandas,559,RCT,12,Double-A,111,Southern League,239,Southern League North,108,Los Angeles Angels,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Amarillo Sod Poodles,5368,AMA,12,Double-A,109,Texas League,242,Texas League South,109,Arizona Diamondbacks,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Arkansas Travelers,574,ARK,12,Double-A,109,Texas League,241,Texas League North,136,Seattle Mariners,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Corpus Christi Hooks,482,CC,12,Double-A,109,Texas League,242,Texas League South,117,Houston Astros,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Frisco RoughRiders,540,FRI,12,Double-A,109,Texas League,242,Texas League South,140,Texas Rangers,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Midland RockHounds,237,MID,12,Double-A,109,Texas League,242,Texas League South,133,Athletics,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Northwest Arkansas Naturals,1350,NWA,12,Double-A,109,Texas League,241,Texas League North,118,Kansas City Royals,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+San Antonio Missions,510,SA,12,Double-A,109,Texas League,242,Texas League South,135,San Diego Padres,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Springfield Cardinals,440,SPR,12,Double-A,109,Texas League,241,Texas League North,138,St. Louis Cardinals,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Tulsa Drillers,260,TUL,12,Double-A,109,Texas League,241,Texas League North,119,Los Angeles Dodgers,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Wichita Wind Surge,3898,WCH,12,Double-A,109,Texas League,241,Texas League North,142,Minnesota Twins,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Beloit Sky Carp,554,BEL,13,High-A,118,Midwest League,225,Midwest League West,146,Miami Marlins,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Cedar Rapids Kernels,492,CR,13,High-A,118,Midwest League,225,Midwest League West,142,Minnesota Twins,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Dayton Dragons,459,DAY,13,High-A,118,Midwest League,224,Midwest League East,113,Cincinnati Reds,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Fort Wayne TinCaps,584,FW,13,High-A,118,Midwest League,224,Midwest League East,135,San Diego Padres,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Great Lakes Loons,456,GL,13,High-A,118,Midwest League,224,Midwest League East,119,Los Angeles Dodgers,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Lake County Captains,437,LC,13,High-A,118,Midwest League,224,Midwest League East,114,Cleveland Guardians,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Lansing Lugnuts,499,LAN,13,High-A,118,Midwest League,224,Midwest League East,133,Athletics,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Peoria Chiefs,443,PEO,13,High-A,118,Midwest League,225,Midwest League West,138,St. Louis Cardinals,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Quad Cities River Bandits,565,QC,13,High-A,118,Midwest League,225,Midwest League West,118,Kansas City Royals,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+South Bend Cubs,550,SB,13,High-A,118,Midwest League,225,Midwest League West,112,Chicago Cubs,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+West Michigan Whitecaps,582,WM,13,High-A,118,Midwest League,224,Midwest League East,116,Detroit Tigers,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Wisconsin Timber Rattlers,572,WIS,13,High-A,118,Midwest League,225,Midwest League West,158,Milwaukee Brewers,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Eugene Emeralds,461,EUG,13,High-A,126,Northwest League,,,137,San Francisco Giants,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Everett AquaSox,403,EVE,13,High-A,126,Northwest League,,,136,Seattle Mariners,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Hillsboro Hops,419,HIL,13,High-A,126,Northwest League,,,109,Arizona Diamondbacks,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Spokane Indians,486,SPO,13,High-A,126,Northwest League,,,115,Colorado Rockies,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Tri-City Dust Devils,460,TRI,13,High-A,126,Northwest League,,,108,Los Angeles Angels,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Vancouver Canadians,435,VAN,13,High-A,126,Northwest League,,,141,Toronto Blue Jays,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Asheville Tourists,573,ASH,13,High-A,116,South Atlantic League,238,South Atlantic League South,117,Houston Astros,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Bowling Green Hot Rods,2498,BG,13,High-A,116,South Atlantic League,238,South Atlantic League South,139,Tampa Bay Rays,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Brooklyn Cyclones,453,BRK,13,High-A,116,South Atlantic League,237,South Atlantic League North,121,New York Mets,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Frederick Keys,493,FRE,13,High-A,116,South Atlantic League,237,South Atlantic League North,110,Baltimore Orioles,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Greensboro Grasshoppers,477,GBO,13,High-A,116,South Atlantic League,237,South Atlantic League North,134,Pittsburgh Pirates,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Greenville Drive,428,GVL,13,High-A,116,South Atlantic League,238,South Atlantic League South,111,Boston Red Sox,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Hub City Spartanburgers,6324,HCS,13,High-A,116,South Atlantic League,238,South Atlantic League South,140,Texas Rangers,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Hudson Valley Renegades,537,HV,13,High-A,116,South Atlantic League,237,South Atlantic League North,147,New York Yankees,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Jersey Shore BlueClaws,427,JS,13,High-A,116,South Atlantic League,237,South Atlantic League North,143,Philadelphia Phillies,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Rome Emperors,432,ROM,13,High-A,116,South Atlantic League,238,South Atlantic League South,144,Atlanta Braves,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Wilmington Blue Rocks,426,WIL,13,High-A,116,South Atlantic League,237,South Atlantic League North,120,Washington Nationals,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Winston-Salem Dash,580,WS,13,High-A,116,South Atlantic League,238,South Atlantic League South,145,Chicago White Sox,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Fresno Grizzlies,259,FRE,14,Single-A,110,California League,208,California League North,115,Colorado Rockies,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Inland Empire 66ers,401,IE,14,Single-A,110,California League,209,California League South,136,Seattle Mariners,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Lake Elsinore Storm,103,LE,14,Single-A,110,California League,209,California League South,135,San Diego Padres,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Ontario Tower Buzzers,6482,ONT,14,Single-A,110,California League,209,California League South,119,Los Angeles Dodgers,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Rancho Cucamonga Quakes,526,RC,14,Single-A,110,California League,209,California League South,108,Los Angeles Angels,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+San Jose Giants,476,SJ,14,Single-A,110,California League,208,California League North,137,San Francisco Giants,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Stockton Ports,524,STK,14,Single-A,110,California League,208,California League North,133,Athletics,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Visalia Rawhide,516,VIS,14,Single-A,110,California League,208,California League North,109,Arizona Diamondbacks,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Augusta GreenJackets,478,AUG,14,Single-A,122,Carolina League,211,Carolina League South,144,Atlanta Braves,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Charleston RiverDogs,233,CHS,14,Single-A,122,Carolina League,211,Carolina League South,139,Tampa Bay Rays,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Columbia Fireflies,3705,COL,14,Single-A,122,Carolina League,211,Carolina League South,118,Kansas City Royals,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Delmarva Shorebirds,548,DEL,14,Single-A,122,Carolina League,210,Carolina League North,110,Baltimore Orioles,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Fayetteville Woodpeckers,3712,FAY,14,Single-A,122,Carolina League,210,Carolina League North,117,Houston Astros,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Fredericksburg Nationals,436,FBG,14,Single-A,122,Carolina League,210,Carolina League North,120,Washington Nationals,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Hickory Crawdads,448,HIC,14,Single-A,122,Carolina League,211,Carolina League South,140,Texas Rangers,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Hill City Howlers,481,HC,14,Single-A,122,Carolina League,210,Carolina League North,114,Cleveland Guardians,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Kannapolis Cannon Ballers,487,KAN,14,Single-A,122,Carolina League,211,Carolina League South,145,Chicago White Sox,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Myrtle Beach Pelicans,521,MB,14,Single-A,122,Carolina League,211,Carolina League South,112,Chicago Cubs,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Salem RidgeYaks,414,SAL,14,Single-A,122,Carolina League,210,Carolina League North,111,Boston Red Sox,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Wilson Warbirds,249,WIL,14,Single-A,122,Carolina League,210,Carolina League North,158,Milwaukee Brewers,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Bradenton Marauders,3390,BRD,14,Single-A,123,Florida State League,215,Florida State League West,134,Pittsburgh Pirates,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Clearwater Threshers,566,CLR,14,Single-A,123,Florida State League,215,Florida State League West,143,Philadelphia Phillies,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Daytona Tortugas,450,DBT,14,Single-A,123,Florida State League,214,Florida State League East,113,Cincinnati Reds,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Dunedin Blue Jays,424,DUN,14,Single-A,123,Florida State League,215,Florida State League West,141,Toronto Blue Jays,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Fort Myers Mighty Mussels,509,FTM,14,Single-A,123,Florida State League,215,Florida State League West,142,Minnesota Twins,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Jupiter Hammerheads,479,JUP,14,Single-A,123,Florida State League,214,Florida State League East,146,Miami Marlins,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Lakeland Flying Tigers,570,LAK,14,Single-A,123,Florida State League,215,Florida State League West,116,Detroit Tigers,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Palm Beach Cardinals,279,PMB,14,Single-A,123,Florida State League,214,Florida State League East,138,St. Louis Cardinals,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+St. Lucie Mets,507,SLU,14,Single-A,123,Florida State League,214,Florida State League East,121,New York Mets,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+Tampa Tarpons,587,TAM,14,Single-A,123,Florida State League,215,Florida State League West,147,New York Yankees,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+ACL Angels,404,A-ANG,16,Rookie,121,Arizona Complex League,570,Arizona Complex League Central,108,Los Angeles Angels,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+ACL Athletics,5426,A-ATH,16,Rookie,121,Arizona Complex League,560,Arizona Complex League East,133,Athletics,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+ACL Brewers,406,A-BRW,16,Rookie,121,Arizona Complex League,570,Arizona Complex League Central,158,Milwaukee Brewers,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+ACL Cubs,407,A-CUB,16,Rookie,121,Arizona Complex League,560,Arizona Complex League East,112,Chicago Cubs,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+ACL D-backs,1991,A-DBA,16,Rookie,121,Arizona Complex League,560,Arizona Complex League East,109,Arizona Diamondbacks,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+ACL Dodgers,5427,A-DOD,16,Rookie,121,Arizona Complex League,570,Arizona Complex League Central,119,Los Angeles Dodgers,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+ACL Giants,408,A-GIA,16,Rookie,121,Arizona Complex League,560,Arizona Complex League East,137,San Francisco Giants,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+ACL Guardians,5374,A-GUA,16,Rookie,121,Arizona Complex League,570,Arizona Complex League Central,114,Cleveland Guardians,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+ACL Mariners,409,A-MRN,16,Rookie,121,Arizona Complex League,561,Arizona Complex League West,136,Seattle Mariners,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+ACL Padres,410,A-PAD,16,Rookie,121,Arizona Complex League,561,Arizona Complex League West,135,San Diego Padres,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+ACL Rangers,411,A-RAN,16,Rookie,121,Arizona Complex League,561,Arizona Complex League West,140,Texas Rangers,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+ACL Reds,3430,A-RED,16,Rookie,121,Arizona Complex League,570,Arizona Complex League Central,113,Cincinnati Reds,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+ACL Rockies,1994,A-RCK,16,Rookie,121,Arizona Complex League,560,Arizona Complex League East,115,Colorado Rockies,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+ACL Royals,412,A-ROY,16,Rookie,121,Arizona Complex League,561,Arizona Complex League West,118,Kansas City Royals,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+ACL White Sox,1997,A-WSX,16,Rookie,121,Arizona Complex League,561,Arizona Complex League West,145,Chicago White Sox,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+DSL Angels,600,D-ANG,16,Rookie,130,Dominican Summer League,246,Dominican Summer League South,108,Los Angeles Angels,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+DSL Arizona Black,610,D-ARB,16,Rookie,130,Dominican Summer League,470,Dominican Summer League Southwest,109,Arizona Diamondbacks,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+DSL Arizona Red,5087,D-ARR,16,Rookie,130,Dominican Summer League,246,Dominican Summer League South,109,Arizona Diamondbacks,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+DSL Astros Blue,601,D-ASB,16,Rookie,130,Dominican Summer League,250,Dominican Summer League West,117,Houston Astros,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+DSL Astros Orange,5005,D-ASO,16,Rookie,130,Dominican Summer League,245,Dominican Summer League North,117,Houston Astros,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+DSL Athletics,602,D-ATH,16,Rookie,130,Dominican Summer League,250,Dominican Summer League West,133,Athletics,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+DSL Blue Jays Blue,604,D-BJB,16,Rookie,130,Dominican Summer League,470,Dominican Summer League Southwest,141,Toronto Blue Jays,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+DSL Blue Jays Red,1610,D-BJR,16,Rookie,130,Dominican Summer League,246,Dominican Summer League South,141,Toronto Blue Jays,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+DSL Braves,605,D-BRV,16,Rookie,130,Dominican Summer League,245,Dominican Summer League North,144,Atlanta Braves,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+DSL Brewers Blue,607,D-BWB,16,Rookie,130,Dominican Summer League,249,Dominican Summer League Northwest,158,Milwaukee Brewers,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+DSL Brewers Gold,2101,D-BWG,16,Rookie,130,Dominican Summer League,247,Dominican Summer League Central,158,Milwaukee Brewers,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+DSL CLE Goryl,5506,D-CLG,16,Rookie,130,Dominican Summer League,247,Dominican Summer League Central,114,Cleveland Guardians,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+DSL CLE Mendoza,616,D-CLM,16,Rookie,130,Dominican Summer League,249,Dominican Summer League Northwest,114,Cleveland Guardians,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+DSL Cardinals,608,D-CAR,16,Rookie,130,Dominican Summer League,401,Dominican Summer League Southeast,138,St. Louis Cardinals,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+DSL Colorado,2131,D-COL,16,Rookie,130,Dominican Summer League,401,Dominican Summer League Southeast,115,Colorado Rockies,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+DSL Cubs Blue,609,D-CUB,16,Rookie,130,Dominican Summer League,247,Dominican Summer League Central,112,Chicago Cubs,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+DSL Cubs Red,2270,D-CUR,16,Rookie,130,Dominican Summer League,470,Dominican Summer League Southwest,112,Chicago Cubs,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+DSL Giants Black,2134,D-GIB,16,Rookie,130,Dominican Summer League,246,Dominican Summer League South,137,San Francisco Giants,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+DSL Giants Orange,615,D-GIO,16,Rookie,130,Dominican Summer League,470,Dominican Summer League Southwest,137,San Francisco Giants,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+DSL LAD Bautista,611,D-LAB,16,Rookie,130,Dominican Summer League,245,Dominican Summer League North,119,Los Angeles Dodgers,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+DSL LAD Mega,612,D-LAM,16,Rookie,130,Dominican Summer League,249,Dominican Summer League Northwest,119,Los Angeles Dodgers,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+DSL Mariners,618,D-MRN,16,Rookie,130,Dominican Summer League,470,Dominican Summer League Southwest,136,Seattle Mariners,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+DSL Marlins,619,D-MRL,16,Rookie,130,Dominican Summer League,401,Dominican Summer League Southeast,146,Miami Marlins,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+DSL Mets Blue,620,D-MEB,16,Rookie,130,Dominican Summer League,401,Dominican Summer League Southeast,121,New York Mets,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+DSL Mets Orange,2117,D-MEO,16,Rookie,130,Dominican Summer League,246,Dominican Summer League South,121,New York Mets,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+DSL Miami,2127,D-MIA,16,Rookie,130,Dominican Summer League,248,Dominican Summer League East,146,Miami Marlins,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+DSL NYY Bombers,634,D-NYB,16,Rookie,130,Dominican Summer League,401,Dominican Summer League Southeast,147,New York Yankees,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+DSL NYY Yankees,635,D-NYY,16,Rookie,130,Dominican Summer League,248,Dominican Summer League East,147,New York Yankees,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+DSL Nationals,1270,D-NAT,16,Rookie,130,Dominican Summer League,246,Dominican Summer League South,120,Washington Nationals,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+DSL Orioles Black,621,D-ORB,16,Rookie,130,Dominican Summer League,250,Dominican Summer League West,110,Baltimore Orioles,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+DSL Orioles Orange,3130,D-ORO,16,Rookie,130,Dominican Summer League,247,Dominican Summer League Central,110,Baltimore Orioles,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+DSL Padres Brown,622,D-PAB,16,Rookie,130,Dominican Summer League,250,Dominican Summer League West,135,San Diego Padres,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+DSL Padres Gold,2122,D-PAG,16,Rookie,130,Dominican Summer League,249,Dominican Summer League Northwest,135,San Diego Padres,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+DSL Phillies Red,623,D-PHR,16,Rookie,130,Dominican Summer League,401,Dominican Summer League Southeast,143,Philadelphia Phillies,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+DSL Phillies White,5085,D-PHW,16,Rookie,130,Dominican Summer League,248,Dominican Summer League East,143,Philadelphia Phillies,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+DSL Pirates Black,624,D-PIB,16,Rookie,130,Dominican Summer League,470,Dominican Summer League Southwest,134,Pittsburgh Pirates,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+DSL Pirates Gold,4404,D-PIG,16,Rookie,130,Dominican Summer League,247,Dominican Summer League Central,134,Pittsburgh Pirates,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+DSL Rangers Blue,625,D-RNB,16,Rookie,130,Dominican Summer League,401,Dominican Summer League Southeast,140,Texas Rangers,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+DSL Rangers Red,2413,D-RNR,16,Rookie,130,Dominican Summer League,248,Dominican Summer League East,140,Texas Rangers,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+DSL Rays,1611,D-RAY,16,Rookie,130,Dominican Summer League,245,Dominican Summer League North,139,Tampa Bay Rays,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+DSL Red Sox Blue,626,D-RSB,16,Rookie,130,Dominican Summer League,245,Dominican Summer League North,111,Boston Red Sox,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+DSL Red Sox Red,627,D-RSR,16,Rookie,130,Dominican Summer League,249,Dominican Summer League Northwest,111,Boston Red Sox,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+DSL Reds,628,D-RED,16,Rookie,130,Dominican Summer League,250,Dominican Summer League West,113,Cincinnati Reds,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+DSL Rockies,629,D-RCK,16,Rookie,130,Dominican Summer League,248,Dominican Summer League East,115,Colorado Rockies,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+DSL Rojos,2412,D-ROJ,16,Rookie,130,Dominican Summer League,247,Dominican Summer League Central,113,Cincinnati Reds,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+DSL Royals Fortuna,2128,D-ROF,16,Rookie,130,Dominican Summer League,245,Dominican Summer League North,118,Kansas City Royals,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+DSL Royals Ventura,630,D-ROV,16,Rookie,130,Dominican Summer League,250,Dominican Summer League West,118,Kansas City Royals,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+DSL Tampa Bay,5086,D-TAM,16,Rookie,130,Dominican Summer League,249,Dominican Summer League Northwest,139,Tampa Bay Rays,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+DSL Tigers 1,631,D-TI1,16,Rookie,130,Dominican Summer League,246,Dominican Summer League South,116,Detroit Tigers,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+DSL Tigers 2,2132,D-TI2,16,Rookie,130,Dominican Summer League,248,Dominican Summer League East,116,Detroit Tigers,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+DSL Twins,632,D-TWI,16,Rookie,130,Dominican Summer League,248,Dominican Summer League East,142,Minnesota Twins,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+DSL White Sox,633,D-WSX,16,Rookie,130,Dominican Summer League,470,Dominican Summer League Southwest,145,Chicago White Sox,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+FCL Astros,1998,F-AST,16,Rookie,124,Florida Complex League,216,Florida Complex League East,117,Houston Astros,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+FCL Blue Jays,1390,F-BLU,16,Rookie,124,Florida Complex League,217,Florida Complex League North,141,Toronto Blue Jays,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+FCL Braves,464,F-BRV,16,Rookie,124,Florida Complex League,218,Florida Complex League South,144,Atlanta Braves,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+FCL Cardinals,1370,F-CAR,16,Rookie,124,Florida Complex League,216,Florida Complex League East,138,St. Louis Cardinals,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+FCL Marlins,467,F-MRL,16,Rookie,124,Florida Complex League,216,Florida Complex League East,146,Miami Marlins,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+FCL Mets,468,F-MET,16,Rookie,124,Florida Complex League,216,Florida Complex League East,121,New York Mets,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+FCL Nationals,466,F-NAT,16,Rookie,124,Florida Complex League,216,Florida Complex League East,120,Washington Nationals,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+FCL Orioles,599,F-ORI,16,Rookie,124,Florida Complex League,218,Florida Complex League South,110,Baltimore Orioles,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+FCL Phillies,469,F-PHI,16,Rookie,124,Florida Complex League,217,Florida Complex League North,143,Philadelphia Phillies,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+FCL Pirates,470,F-PIR,16,Rookie,124,Florida Complex League,218,Florida Complex League South,134,Pittsburgh Pirates,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+FCL Rays,2003,F-RAY,16,Rookie,124,Florida Complex League,218,Florida Complex League South,139,Tampa Bay Rays,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+FCL Red Sox,471,F-RSX,16,Rookie,124,Florida Complex League,218,Florida Complex League South,111,Boston Red Sox,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+FCL Tigers,473,F-TIG,16,Rookie,124,Florida Complex League,217,Florida Complex League North,116,Detroit Tigers,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+FCL Twins,474,F-TWI,16,Rookie,124,Florida Complex League,218,Florida Complex League South,142,Minnesota Twins,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00
+FCL Yankees,475,F-YAN,16,Rookie,124,Florida Complex League,217,Florida Complex League North,147,New York Yankees,2026,mlb_statsapi_milb_rosters,2026-03-24T19:10:22.872718+00:00

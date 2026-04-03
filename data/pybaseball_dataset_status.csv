@@ -1,0 +1,18 @@
+dataset,status,row_count,column_count,error
+statcast_catcher_framing,error,0,0,"ParserError: Error tokenizing data. C error: Expected 1 fields in line 38, saw 4
+"
+batting_stats,ok,1470,320,
+chadwick_register,ok,25901,8,
+pitching_stats,ok,873,393,
+playerid_lookup_aaron_judge,ok,1,8,
+schedule_and_record_NYY,ok,162,20,
+standings,ok,30,5,
+statcast,ok,3704,118,
+statcast_batter_mike_trout,ok,23,118,
+statcast_catcher_poptime,ok,111,14,
+statcast_oaa_outfield,ok,326,16,
+statcast_outfield_catch_prob,ok,326,18,
+statcast_outfielder_jump,ok,234,12,
+statcast_pitcher_gerrit_cole,ok,0,118,
+team_batting,ok,30,319,
+team_pitching,ok,30,392,
